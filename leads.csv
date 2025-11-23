@@ -1,0 +1,501 @@
+lead_id,company_name,industry,company_size,employee_count,annual_revenue_usd,location,contact_title,decision_maker_level,lead_source,website_visits,pages_viewed,time_spent_minutes,pricing_page_visits,product_demo_requests,trial_started,whitepaper_downloads,case_study_downloads,emails_sent,emails_opened,email_open_rate,email_clicks,email_replies,sales_calls_conducted,demo_meetings_attended,proposal_sent,negotiation_stage,budget_allocated,implementation_timeline_months,competitor_mentioned,pain_point_identified,lead_creation_date,last_contact_date,converted,contract_value_usd
+LEAD_00001,Company_1,Energy,Enterprise (5000+),7500,500000,Singapore,CEO,Director,Google Ads,28,3,115,6,1,0,4,2,6,0,0.0,4,2,4,0,1,Proposal,0,11,0,0,2025-10-03,2026-01-03,0,0
+LEAD_00002,Company_2,Manufacturing,Enterprise (5000+),25,2000000,Australia,CTO,Director,Cold Email,21,7,92,3,2,0,2,0,4,3,75.0,0,3,4,0,0,Not Started,0,2,0,0,2025-08-04,2025-10-01,0,0
+LEAD_00003,Company_3,Retail,Startup (1-50),7500,100000000,Australia,VP Sales,Specialist,Referral,39,21,83,0,1,0,0,3,5,7,140.0,2,2,3,0,0,Initial Contact,0,5,0,1,2025-06-12,2025-08-30,0,0
+LEAD_00004,Company_4,Energy,Medium (251-1000),1500,5000000,Canada,Procurement Manager,Director,LinkedIn,20,19,52,8,1,0,3,1,1,0,0.0,8,4,0,0,0,Discovery,0,3,1,0,2025-06-12,2025-09-01,0,0
+LEAD_00005,Company_5,Healthcare,Small (51-250),500,100000000,Canada,Procurement Manager,Specialist,Google Ads,37,19,90,4,2,0,4,2,7,2,28.57,0,4,0,1,1,Negotiation,0,7,0,1,2024-11-26,2024-12-22,0,0
+LEAD_00006,Company_6,Telecommunications,Startup (1-50),75,500000000,UK,CFO,Specialist,Trade Show,19,17,81,1,2,0,4,1,8,0,0.0,4,4,0,1,1,Not Started,1,10,0,1,2025-07-15,2025-12-15,0,0
+LEAD_00007,Company_7,Retail,Small (51-250),7500,500000,Australia,Marketing Director,Specialist,Partner,28,13,67,7,2,0,0,4,9,8,88.89,1,1,0,1,1,Not Started,0,10,0,0,2025-04-24,2025-07-10,1,379029
+LEAD_00008,Company_8,Retail,Small (51-250),25,2000000,UK,CTO,Director,Content,3,17,64,1,1,0,1,0,8,1,12.5,3,2,2,0,1,Initial Contact,1,10,1,1,2025-06-22,2025-11-30,0,0
+LEAD_00009,Company_9,Energy,Medium (251-1000),25,5000000,UK,CFO,Specialist,Partner,6,27,113,2,1,0,0,3,5,8,160.0,0,1,1,2,0,Negotiation,0,4,0,1,2025-03-10,2025-05-21,0,0
+LEAD_00010,Company_10,Finance,Small (51-250),7500,500000,Singapore,CEO,Manager,Partner,27,13,0,9,2,0,0,4,3,12,400.0,2,3,1,1,1,Discovery,0,0,0,0,2025-04-16,2025-06-24,0,0
+LEAD_00011,Company_11,Healthcare,Small (51-250),3000,100000000,UK,CEO,C-Level,LinkedIn,27,19,57,0,2,0,4,4,10,3,30.0,9,1,3,2,0,Not Started,1,8,0,0,2025-10-21,2025-10-27,0,0
+LEAD_00012,Company_12,Energy,Medium (251-1000),75,500000,Germany,CEO,C-Level,Inbound,3,20,25,1,2,0,3,4,11,1,9.09,6,3,2,2,0,Discovery,1,0,1,0,2025-10-06,2025-10-29,0,0
+LEAD_00013,Company_13,Healthcare,Small (51-250),3000,2000000,India,CEO,Specialist,Inbound,21,23,108,6,1,0,0,0,9,3,33.33,9,3,0,0,1,Proposal,0,5,1,0,2025-09-01,2026-02-06,0,0
+LEAD_00014,Company_14,Healthcare,Small (51-250),500,50000000,USA,Marketing Director,C-Level,Trade Show,11,14,19,9,1,0,1,2,6,11,183.33,2,3,0,0,0,Negotiation,1,0,0,1,2025-10-12,2025-12-05,0,0
+LEAD_00015,Company_15,Telecommunications,Small (51-250),25,500000,Canada,CTO,Director,Referral,44,21,115,1,0,1,2,0,5,10,200.0,3,1,4,0,0,Demo,1,2,0,0,2025-03-25,2025-06-20,1,95333
+LEAD_00016,Company_16,Retail,Startup (1-50),25,500000000,Germany,Operations Manager,Director,Inbound,2,29,86,5,1,0,0,2,13,10,76.92,1,2,4,1,0,Proposal,1,9,1,1,2025-10-06,2025-10-17,0,0
+LEAD_00017,Company_17,Manufacturing,Startup (1-50),1500,500000,USA,VP Sales,C-Level,Partner,21,3,9,2,1,0,0,4,3,9,300.0,2,1,3,0,0,Negotiation,0,4,0,0,2025-09-03,2026-02-09,0,0
+LEAD_00018,Company_18,Telecommunications,Startup (1-50),500,100000000,Australia,Marketing Director,Director,Inbound,43,12,58,3,1,1,1,4,6,5,83.33,8,2,0,1,1,Initial Contact,0,9,0,1,2024-12-18,2025-05-01,0,0
+LEAD_00019,Company_19,Telecommunications,Medium (251-1000),25,100000000,Australia,Marketing Director,C-Level,Partner,1,26,74,7,2,0,3,3,3,14,466.67,2,2,3,1,0,Initial Contact,1,6,1,1,2024-12-06,2024-12-17,0,0
+LEAD_00020,Company_20,Healthcare,Enterprise (5000+),500,5000000,Australia,Operations Manager,C-Level,Cold Email,23,22,40,2,1,0,0,2,10,10,100.0,4,3,2,1,0,Discovery,1,9,1,0,2025-02-05,2025-04-23,1,181297
+LEAD_00021,Company_21,Education,Small (51-250),75,100000000,Germany,Operations Manager,C-Level,LinkedIn,33,7,104,9,2,0,0,4,12,6,50.0,1,1,1,1,0,Not Started,0,7,0,0,2025-02-13,2025-02-25,0,0
+LEAD_00022,Company_22,Retail,Small (51-250),150,10000000,Germany,VP Sales,Specialist,LinkedIn,26,17,4,5,0,0,3,1,6,2,33.33,3,2,0,0,0,Demo,1,11,0,1,2025-07-27,2025-09-18,0,0
+LEAD_00023,Company_23,Finance,Medium (251-1000),25,2000000,Canada,VP Sales,C-Level,Referral,40,11,64,0,0,0,1,3,4,2,50.0,6,4,2,1,0,Initial Contact,0,8,0,1,2025-02-24,2025-06-03,0,0
+LEAD_00024,Company_24,Telecommunications,Small (51-250),1500,2000000,India,Operations Manager,Specialist,Inbound,0,22,16,6,2,0,0,0,2,11,550.0,6,2,0,0,0,Negotiation,0,5,0,0,2024-12-20,2025-01-25,0,0
+LEAD_00025,Company_25,Manufacturing,Startup (1-50),75,50000000,UK,CEO,C-Level,Inbound,7,13,21,7,2,0,3,3,8,9,112.5,2,4,4,0,0,Not Started,0,10,1,0,2025-01-12,2025-06-06,0,0
+LEAD_00026,Company_26,Education,Enterprise (5000+),7500,50000000,Australia,Marketing Director,C-Level,Content,22,1,97,7,2,0,0,1,4,11,275.0,4,1,3,1,1,Not Started,1,8,1,0,2025-09-28,2025-10-26,0,0
+LEAD_00027,Company_27,Education,Large (1000-5000),500,2000000,Singapore,CFO,C-Level,Google Ads,37,17,119,2,1,1,2,2,9,7,77.78,0,1,4,0,1,Negotiation,0,7,1,0,2025-09-13,2026-02-10,1,282951
+LEAD_00028,Company_28,Finance,Small (51-250),7500,500000000,India,VP Sales,Director,Cold Email,5,23,108,9,0,0,4,0,7,4,57.14,9,1,1,2,0,Not Started,1,8,0,1,2025-05-22,2025-09-01,0,0
+LEAD_00029,Company_29,Telecommunications,Startup (1-50),3000,50000000,Singapore,VP Sales,Specialist,LinkedIn,21,1,40,0,2,1,2,0,12,3,25.0,9,2,4,0,0,Initial Contact,0,9,0,1,2025-10-17,2025-10-24,0,0
+LEAD_00030,Company_30,Manufacturing,Large (1000-5000),75,5000000,Canada,Operations Manager,Specialist,Cold Email,24,10,92,8,1,0,0,2,2,6,300.0,9,0,0,0,0,Negotiation,1,3,0,0,2025-02-09,2025-02-24,0,0
+LEAD_00031,Company_31,Retail,Enterprise (5000+),7500,100000000,Canada,CTO,C-Level,LinkedIn,17,8,67,5,0,0,1,3,4,6,150.0,0,2,4,1,1,Negotiation,1,8,0,1,2025-01-18,2025-06-06,0,0
+LEAD_00032,Company_32,Technology,Large (1000-5000),25,2000000,Canada,CFO,C-Level,Cold Email,16,11,68,8,1,0,4,4,5,12,240.0,4,2,0,1,0,Discovery,1,6,1,0,2025-03-16,2025-04-09,0,0
+LEAD_00033,Company_33,Manufacturing,Startup (1-50),500,50000000,USA,CFO,Director,Trade Show,11,16,10,6,0,0,2,3,3,8,266.67,9,3,1,0,1,Demo,1,4,0,1,2025-08-01,2025-08-31,0,0
+LEAD_00034,Company_34,Finance,Large (1000-5000),150,2000000,Singapore,VP Sales,Director,Partner,5,14,55,0,1,0,3,1,9,8,88.89,8,3,4,1,1,Discovery,0,4,0,0,2025-08-18,2025-10-23,0,0
+LEAD_00035,Company_35,Education,Medium (251-1000),75,10000000,India,CEO,Director,LinkedIn,25,24,50,0,0,0,1,4,13,4,30.77,0,2,3,2,1,Demo,0,0,0,0,2025-05-25,2025-07-25,0,0
+LEAD_00036,Company_36,Retail,Large (1000-5000),25,500000,India,CTO,Specialist,Cold Email,26,16,20,5,0,0,2,3,5,12,240.0,0,4,3,2,1,Negotiation,0,1,1,0,2025-10-04,2025-12-21,0,0
+LEAD_00037,Company_37,Manufacturing,Small (51-250),1500,100000000,Germany,CFO,Specialist,Inbound,7,25,98,4,1,1,3,2,2,11,550.0,3,3,3,1,0,Not Started,0,9,1,0,2025-02-11,2025-03-24,0,0
+LEAD_00038,Company_38,Technology,Small (51-250),3000,2000000,Germany,VP Sales,Specialist,Google Ads,18,28,75,8,2,0,0,1,11,12,109.09,3,2,4,0,0,Demo,1,2,1,1,2024-12-15,2025-03-07,0,0
+LEAD_00039,Company_39,Technology,Medium (251-1000),500,500000,Australia,CFO,C-Level,Trade Show,41,25,25,1,0,0,3,1,3,7,233.33,1,0,4,2,1,Negotiation,0,7,0,1,2024-11-23,2025-01-13,0,0
+LEAD_00040,Company_40,Healthcare,Startup (1-50),75,50000000,Germany,Procurement Manager,Specialist,Trade Show,0,17,114,7,2,0,2,1,14,9,64.29,8,4,4,2,0,Negotiation,0,5,0,0,2025-08-20,2026-02-08,0,0
+LEAD_00041,Company_41,Healthcare,Small (51-250),75,500000,Canada,CTO,Manager,Google Ads,28,21,18,4,1,0,2,4,9,0,0.0,8,1,0,0,0,Discovery,0,11,0,1,2025-04-22,2025-07-26,0,0
+LEAD_00042,Company_42,Energy,Enterprise (5000+),150,100000000,India,CTO,Manager,Cold Email,44,5,108,1,2,0,0,0,7,8,114.29,1,2,1,1,0,Discovery,0,9,0,0,2025-09-06,2025-09-19,0,0
+LEAD_00043,Company_43,Finance,Small (51-250),150,2000000,Singapore,Procurement Manager,Director,Inbound,48,16,59,9,2,0,3,4,2,7,350.0,8,2,3,2,0,Not Started,0,10,0,1,2025-05-02,2025-07-31,0,0
+LEAD_00044,Company_44,Telecommunications,Small (51-250),1500,10000000,Canada,Marketing Director,Specialist,Referral,34,22,70,5,2,0,3,3,9,5,55.56,5,4,0,0,1,Proposal,1,4,0,0,2025-01-27,2025-06-16,0,0
+LEAD_00045,Company_45,Manufacturing,Startup (1-50),3000,500000000,USA,Procurement Manager,Manager,Google Ads,39,23,46,9,2,1,0,0,14,12,85.71,7,3,3,0,0,Initial Contact,0,0,0,0,2025-01-16,2025-04-08,0,0
+LEAD_00046,Company_46,Manufacturing,Large (1000-5000),1500,50000000,Germany,Operations Manager,Director,Cold Email,13,17,118,7,2,0,3,3,4,2,50.0,9,3,0,2,0,Proposal,0,11,0,0,2025-04-23,2025-05-02,0,0
+LEAD_00047,Company_47,Telecommunications,Small (51-250),25,2000000,Canada,Operations Manager,Specialist,Google Ads,34,7,70,3,0,0,0,0,13,2,15.38,3,3,4,1,1,Proposal,1,10,0,1,2024-12-17,2025-02-03,0,0
+LEAD_00048,Company_48,Energy,Medium (251-1000),25,100000000,Canada,VP Sales,C-Level,Google Ads,47,8,25,1,0,0,1,4,9,7,77.78,1,1,3,2,1,Not Started,1,11,0,1,2025-07-09,2025-08-27,1,486490
+LEAD_00049,Company_49,Education,Large (1000-5000),1500,50000000,USA,CTO,Manager,LinkedIn,44,5,39,4,0,0,2,1,13,4,30.77,1,4,4,0,0,Demo,0,8,0,0,2024-12-25,2025-02-16,0,0
+LEAD_00050,Company_50,Education,Enterprise (5000+),3000,5000000,UK,Marketing Director,C-Level,Cold Email,19,4,4,1,1,0,1,2,2,9,450.0,8,4,3,2,0,Not Started,1,2,0,0,2025-09-15,2025-10-25,0,0
+LEAD_00051,Company_51,Energy,Startup (1-50),1500,500000,India,Marketing Director,Specialist,Referral,48,11,20,1,2,0,4,1,12,10,83.33,0,3,2,1,0,Not Started,0,2,0,0,2025-02-13,2025-05-31,0,0
+LEAD_00052,Company_52,Education,Enterprise (5000+),3000,500000000,Singapore,CFO,Manager,Partner,12,24,77,5,0,1,4,4,10,13,130.0,6,3,0,0,0,Negotiation,0,1,0,1,2025-10-23,2025-11-16,0,0
+LEAD_00053,Company_53,Healthcare,Large (1000-5000),3000,100000000,Australia,CFO,Specialist,LinkedIn,37,28,3,9,1,0,4,0,12,6,50.0,2,0,2,1,0,Negotiation,0,3,1,1,2025-07-26,2025-11-11,1,16402
+LEAD_00054,Company_54,Manufacturing,Large (1000-5000),7500,5000000,UK,Procurement Manager,C-Level,Google Ads,48,27,22,8,0,0,0,1,4,4,100.0,2,0,0,2,0,Negotiation,0,11,1,0,2025-01-07,2025-02-09,0,0
+LEAD_00055,Company_55,Energy,Large (1000-5000),500,2000000,Germany,Marketing Director,Manager,Partner,45,10,105,3,0,1,3,4,5,7,140.0,1,2,1,2,1,Initial Contact,1,1,0,0,2024-12-30,2025-01-22,0,0
+LEAD_00056,Company_56,Manufacturing,Enterprise (5000+),3000,10000000,Canada,Procurement Manager,C-Level,Content,48,24,83,5,2,0,1,3,2,9,450.0,9,2,3,1,0,Demo,0,8,0,1,2025-07-29,2025-10-14,0,0
+LEAD_00057,Company_57,Telecommunications,Large (1000-5000),150,50000000,USA,Procurement Manager,Specialist,Partner,7,0,14,6,1,0,1,2,10,9,90.0,5,4,1,2,0,Demo,0,11,0,0,2025-09-06,2025-10-30,0,0
+LEAD_00058,Company_58,Technology,Enterprise (5000+),3000,500000,USA,CFO,Specialist,Google Ads,42,10,113,5,2,0,1,1,1,3,300.0,9,4,1,1,0,Negotiation,1,9,1,0,2025-05-02,2025-06-24,0,0
+LEAD_00059,Company_59,Healthcare,Large (1000-5000),3000,50000000,India,CTO,C-Level,Google Ads,19,18,115,7,2,0,1,0,7,1,14.29,1,1,0,2,0,Proposal,0,6,1,0,2025-09-22,2025-11-10,0,0
+LEAD_00060,Company_60,Retail,Medium (251-1000),3000,500000000,UK,Procurement Manager,Manager,Inbound,32,8,108,3,0,0,4,3,10,2,20.0,9,1,2,1,1,Initial Contact,0,7,0,0,2025-11-05,2026-01-22,0,0
+LEAD_00061,Company_61,Healthcare,Large (1000-5000),7500,2000000,Australia,CEO,C-Level,Cold Email,25,26,92,0,2,0,1,4,1,7,700.0,3,0,4,1,0,Proposal,1,2,0,1,2025-04-03,2025-06-22,0,0
+LEAD_00062,Company_62,Energy,Enterprise (5000+),7500,50000000,India,CTO,Specialist,Cold Email,38,1,7,6,1,0,3,2,11,14,127.27,9,2,0,0,0,Discovery,0,5,0,1,2025-08-07,2026-01-31,0,0
+LEAD_00063,Company_63,Retail,Small (51-250),25,500000,Canada,Marketing Director,C-Level,LinkedIn,20,11,40,2,2,0,4,0,11,10,90.91,8,0,4,0,0,Demo,1,9,0,0,2025-06-08,2025-09-18,0,0
+LEAD_00064,Company_64,Technology,Large (1000-5000),7500,2000000,India,Marketing Director,Specialist,Referral,48,3,111,5,2,0,1,4,8,12,150.0,8,0,1,1,1,Demo,0,5,0,1,2025-05-05,2025-09-04,1,14521
+LEAD_00065,Company_65,Energy,Small (51-250),150,50000000,Singapore,Procurement Manager,C-Level,LinkedIn,41,3,18,1,2,0,0,4,3,6,200.0,5,2,4,2,0,Proposal,1,0,0,0,2024-12-01,2025-03-14,0,0
+LEAD_00066,Company_66,Finance,Medium (251-1000),150,10000000,USA,CTO,Manager,Trade Show,42,17,111,8,0,0,2,1,14,12,85.71,3,1,2,2,0,Initial Contact,0,5,0,1,2025-10-16,2026-01-14,0,0
+LEAD_00067,Company_67,Manufacturing,Startup (1-50),7500,100000000,USA,CFO,Manager,Google Ads,40,14,102,0,1,0,2,1,10,1,10.0,6,2,0,2,0,Demo,1,2,0,1,2025-06-11,2025-09-09,0,0
+LEAD_00068,Company_68,Technology,Medium (251-1000),1500,2000000,Germany,CFO,C-Level,Partner,8,18,45,5,0,0,2,0,6,5,83.33,0,3,2,1,1,Proposal,0,10,1,1,2025-03-20,2025-08-27,1,204237
+LEAD_00069,Company_69,Manufacturing,Large (1000-5000),500,100000000,Germany,Operations Manager,C-Level,Content,23,12,27,5,0,0,4,4,7,8,114.29,3,3,2,1,0,Not Started,1,2,1,0,2025-02-06,2025-06-07,0,0
+LEAD_00070,Company_70,Education,Small (51-250),7500,2000000,Australia,Marketing Director,Manager,Google Ads,36,18,109,4,0,0,1,1,10,14,140.0,4,3,0,1,0,Not Started,0,2,0,0,2025-11-01,2026-03-30,0,0
+LEAD_00071,Company_71,Finance,Small (51-250),3000,10000000,Canada,VP Sales,Specialist,Google Ads,48,16,90,4,0,1,4,2,1,3,300.0,7,4,2,1,0,Initial Contact,0,9,0,0,2025-02-13,2025-07-09,0,0
+LEAD_00072,Company_72,Finance,Enterprise (5000+),75,100000000,Singapore,Operations Manager,Manager,LinkedIn,40,5,67,0,0,0,3,2,14,8,57.14,1,1,3,0,0,Proposal,0,10,0,1,2024-12-15,2025-02-13,0,0
+LEAD_00073,Company_73,Technology,Small (51-250),500,5000000,UK,CFO,Specialist,Content,16,15,14,9,1,0,0,4,6,1,16.67,4,1,3,1,1,Not Started,1,10,0,0,2024-12-07,2025-04-08,0,0
+LEAD_00074,Company_74,Finance,Enterprise (5000+),500,500000,India,CTO,C-Level,Content,23,23,98,4,2,0,0,1,7,1,14.29,5,4,3,2,1,Initial Contact,1,9,0,1,2025-05-22,2025-10-10,0,0
+LEAD_00075,Company_75,Retail,Startup (1-50),150,5000000,Australia,CFO,C-Level,Content,20,11,36,1,0,0,2,0,6,8,133.33,4,0,4,0,0,Negotiation,0,10,0,1,2025-06-26,2025-11-25,1,260885
+LEAD_00076,Company_76,Finance,Large (1000-5000),500,50000000,Canada,CTO,Specialist,LinkedIn,38,18,0,6,0,0,2,0,4,11,275.0,8,3,2,2,0,Initial Contact,0,7,1,1,2025-05-28,2025-06-27,0,0
+LEAD_00077,Company_77,Manufacturing,Enterprise (5000+),7500,10000000,Germany,Operations Manager,C-Level,Google Ads,40,4,66,2,1,1,2,0,1,6,600.0,9,3,0,1,0,Discovery,1,4,0,1,2025-06-10,2025-10-18,0,0
+LEAD_00078,Company_78,Manufacturing,Startup (1-50),3000,5000000,India,Marketing Director,Specialist,LinkedIn,38,16,110,3,1,0,1,2,11,6,54.55,0,0,0,0,0,Negotiation,0,3,0,0,2025-05-29,2025-08-20,0,0
+LEAD_00079,Company_79,Energy,Small (51-250),3000,2000000,Germany,CFO,Director,Cold Email,12,25,23,2,2,0,3,1,9,0,0.0,2,2,4,1,0,Proposal,1,8,0,0,2025-10-04,2026-01-23,0,0
+LEAD_00080,Company_80,Manufacturing,Small (51-250),25,50000000,India,Procurement Manager,Manager,Cold Email,10,22,26,2,1,0,3,1,4,12,300.0,1,2,0,0,0,Negotiation,1,8,0,0,2025-03-09,2025-06-25,0,0
+LEAD_00081,Company_81,Energy,Startup (1-50),3000,50000000,UK,CTO,Director,LinkedIn,45,25,39,3,2,1,3,2,7,10,142.86,2,1,3,2,0,Negotiation,1,0,0,1,2025-05-30,2025-09-18,0,0
+LEAD_00082,Company_82,Manufacturing,Small (51-250),3000,5000000,Canada,Marketing Director,Specialist,Content,18,28,62,4,0,0,3,0,7,5,71.43,9,4,2,1,0,Proposal,0,1,1,0,2025-08-09,2025-09-03,0,0
+LEAD_00083,Company_83,Retail,Startup (1-50),150,5000000,India,VP Sales,Manager,Inbound,10,0,60,0,0,1,2,0,2,12,600.0,8,1,0,1,1,Proposal,0,7,1,1,2025-07-22,2025-09-10,0,0
+LEAD_00084,Company_84,Telecommunications,Enterprise (5000+),3000,10000000,Singapore,CTO,Specialist,Google Ads,12,27,35,3,2,0,0,4,1,6,600.0,8,2,0,0,1,Not Started,1,4,0,0,2024-12-05,2024-12-19,0,0
+LEAD_00085,Company_85,Energy,Enterprise (5000+),25,500000,Australia,Operations Manager,Manager,LinkedIn,45,26,97,7,1,0,2,3,8,10,125.0,9,0,1,0,1,Discovery,1,6,0,0,2025-06-28,2025-11-09,0,0
+LEAD_00086,Company_86,Healthcare,Startup (1-50),75,5000000,USA,VP Sales,Manager,LinkedIn,44,24,92,9,2,0,3,1,8,13,162.5,1,1,1,1,0,Proposal,1,0,1,1,2025-10-09,2025-12-24,1,386837
+LEAD_00087,Company_87,Education,Enterprise (5000+),7500,500000000,Singapore,VP Sales,Manager,LinkedIn,0,23,23,6,1,0,2,1,7,5,71.43,2,3,1,0,1,Demo,0,11,0,0,2025-10-22,2026-01-14,0,0
+LEAD_00088,Company_88,Technology,Enterprise (5000+),150,5000000,Singapore,CEO,Manager,Inbound,39,22,23,8,0,0,3,1,14,5,35.71,3,3,2,1,0,Demo,0,9,1,0,2025-02-20,2025-05-18,0,0
+LEAD_00089,Company_89,Manufacturing,Enterprise (5000+),75,100000000,Australia,CFO,Specialist,Inbound,43,9,105,4,1,0,4,3,8,1,12.5,8,0,3,0,0,Discovery,0,11,0,1,2025-11-06,2026-04-13,0,0
+LEAD_00090,Company_90,Finance,Medium (251-1000),150,2000000,USA,CTO,Manager,Trade Show,18,14,3,9,2,0,0,4,3,5,166.67,2,2,3,2,1,Initial Contact,1,4,0,0,2025-01-18,2025-02-17,0,0
+LEAD_00091,Company_91,Telecommunications,Large (1000-5000),1500,500000000,Singapore,VP Sales,Manager,Cold Email,11,22,66,3,2,0,4,3,11,3,27.27,6,3,3,0,0,Initial Contact,0,10,0,0,2025-01-11,2025-06-26,0,0
+LEAD_00092,Company_92,Manufacturing,Small (51-250),500,500000000,India,CEO,Director,Partner,7,20,33,7,0,0,1,0,2,8,400.0,2,3,2,2,0,Demo,0,11,0,0,2025-05-15,2025-07-12,0,0
+LEAD_00093,Company_93,Finance,Medium (251-1000),1500,100000000,India,Operations Manager,C-Level,Content,7,20,56,8,1,0,2,0,7,14,200.0,6,4,2,0,0,Proposal,0,2,1,0,2024-11-25,2025-02-27,0,0
+LEAD_00094,Company_94,Education,Enterprise (5000+),3000,100000000,India,Marketing Director,C-Level,Referral,44,10,48,6,1,0,1,1,8,11,137.5,6,1,1,0,0,Discovery,0,9,0,1,2025-01-29,2025-03-11,0,0
+LEAD_00095,Company_95,Education,Startup (1-50),75,50000000,USA,Procurement Manager,Director,Inbound,11,12,86,6,1,0,2,2,1,0,0.0,8,2,0,1,0,Initial Contact,1,11,0,1,2025-05-21,2025-08-23,0,0
+LEAD_00096,Company_96,Education,Enterprise (5000+),3000,500000,Singapore,Procurement Manager,Director,Partner,47,4,52,4,0,0,4,1,12,12,100.0,1,1,4,0,0,Initial Contact,0,11,0,0,2024-12-03,2025-01-29,0,0
+LEAD_00097,Company_97,Finance,Large (1000-5000),500,2000000,USA,CTO,Specialist,Inbound,32,0,119,3,1,0,3,2,10,7,70.0,5,2,4,0,1,Negotiation,0,1,1,0,2025-10-15,2026-03-28,0,0
+LEAD_00098,Company_98,Manufacturing,Enterprise (5000+),150,10000000,India,VP Sales,Specialist,Content,44,23,115,9,2,0,3,3,9,4,44.44,8,3,0,2,0,Demo,0,1,0,0,2025-10-14,2025-12-17,0,0
+LEAD_00099,Company_99,Education,Startup (1-50),500,500000000,Australia,Procurement Manager,Specialist,Referral,25,11,22,0,1,0,2,0,13,0,0.0,1,4,1,0,0,Proposal,0,8,1,1,2025-11-06,2026-02-12,0,0
+LEAD_00100,Company_100,Retail,Large (1000-5000),25,10000000,Singapore,CFO,Director,Trade Show,38,10,108,9,0,0,3,2,11,3,27.27,1,1,0,1,0,Discovery,0,3,0,0,2025-07-20,2025-08-05,0,0
+LEAD_00101,Company_101,Energy,Enterprise (5000+),500,5000000,Singapore,Procurement Manager,Director,LinkedIn,27,16,68,9,1,0,4,3,4,0,0.0,4,3,0,2,0,Initial Contact,0,3,0,0,2025-08-29,2025-11-25,0,0
+LEAD_00102,Company_102,Finance,Large (1000-5000),25,5000000,Germany,Procurement Manager,Manager,Trade Show,4,3,94,6,1,0,3,0,14,5,35.71,9,2,4,1,1,Negotiation,1,6,0,1,2025-06-14,2025-08-31,0,0
+LEAD_00103,Company_103,Finance,Small (51-250),500,10000000,Germany,Procurement Manager,Specialist,Inbound,7,14,52,0,2,0,4,2,12,1,8.33,9,1,1,1,0,Demo,0,9,0,1,2024-12-26,2025-03-26,0,0
+LEAD_00104,Company_104,Manufacturing,Small (51-250),7500,5000000,UK,CEO,Specialist,Trade Show,24,24,61,0,1,0,1,1,14,14,100.0,9,1,2,1,0,Demo,0,9,0,0,2025-08-10,2025-10-21,0,0
+LEAD_00105,Company_105,Finance,Enterprise (5000+),25,500000,Canada,VP Sales,Specialist,Partner,26,29,40,4,2,0,4,1,4,4,100.0,7,3,4,1,0,Discovery,0,1,0,0,2024-12-18,2025-01-01,0,0
+LEAD_00106,Company_106,Finance,Large (1000-5000),75,100000000,Germany,CFO,C-Level,Google Ads,45,8,56,8,2,0,0,1,3,6,200.0,8,1,2,2,1,Initial Contact,1,2,0,0,2025-08-29,2025-09-29,0,0
+LEAD_00107,Company_107,Education,Startup (1-50),3000,5000000,USA,VP Sales,Manager,Inbound,22,20,59,5,0,0,0,3,6,1,16.67,1,4,1,0,1,Discovery,0,2,0,0,2025-10-07,2025-12-12,0,0
+LEAD_00108,Company_108,Manufacturing,Enterprise (5000+),3000,50000000,Germany,CTO,Specialist,Inbound,29,19,53,2,2,0,0,1,1,5,500.0,4,4,0,1,0,Discovery,1,5,0,1,2025-09-13,2026-01-03,0,0
+LEAD_00109,Company_109,Education,Small (51-250),1500,5000000,UK,CTO,Specialist,Partner,44,18,69,2,2,0,2,4,6,5,83.33,6,3,3,2,0,Not Started,0,2,0,1,2025-10-03,2025-12-10,0,0
+LEAD_00110,Company_110,Energy,Small (51-250),3000,2000000,Singapore,CTO,Specialist,Cold Email,46,18,100,6,0,0,2,0,2,4,200.0,5,2,3,1,0,Negotiation,1,10,1,1,2025-09-24,2025-11-18,0,0
+LEAD_00111,Company_111,Telecommunications,Enterprise (5000+),150,500000,UK,Operations Manager,C-Level,Referral,22,11,56,5,2,0,2,3,9,4,44.44,5,3,1,0,0,Demo,0,4,0,0,2025-09-06,2026-01-07,0,0
+LEAD_00112,Company_112,Energy,Large (1000-5000),7500,2000000,Singapore,Procurement Manager,C-Level,LinkedIn,48,4,9,8,0,0,4,1,2,13,650.0,6,4,3,2,0,Not Started,1,3,1,0,2025-10-29,2026-04-15,0,0
+LEAD_00113,Company_113,Telecommunications,Small (51-250),500,2000000,Australia,Operations Manager,Director,Partner,46,9,39,5,1,1,2,0,7,2,28.57,2,0,2,2,1,Proposal,0,2,0,0,2025-07-11,2025-12-11,0,0
+LEAD_00114,Company_114,Education,Large (1000-5000),1500,50000000,Australia,CEO,Manager,Referral,19,16,6,4,0,0,1,2,12,14,116.67,2,0,3,0,0,Demo,0,7,0,0,2025-01-22,2025-02-16,0,0
+LEAD_00115,Company_115,Energy,Small (51-250),150,500000,Singapore,CTO,Director,Content,17,4,102,9,2,0,0,1,1,9,900.0,9,1,1,2,1,Demo,1,9,0,1,2025-02-26,2025-07-07,0,0
+LEAD_00116,Company_116,Manufacturing,Small (51-250),150,500000,Canada,CFO,Manager,Referral,17,21,37,6,0,0,4,0,12,14,116.67,8,1,1,0,0,Negotiation,0,2,0,0,2025-02-06,2025-04-16,0,0
+LEAD_00117,Company_117,Technology,Medium (251-1000),25,500000,Germany,VP Sales,C-Level,Content,1,15,84,0,2,0,0,4,7,9,128.57,7,0,2,2,0,Proposal,1,5,0,0,2025-07-23,2025-11-02,0,0
+LEAD_00118,Company_118,Education,Small (51-250),3000,500000,USA,Procurement Manager,Specialist,Partner,3,6,60,6,1,0,2,2,5,10,200.0,4,4,3,2,0,Initial Contact,0,6,0,0,2025-03-19,2025-07-15,0,0
+LEAD_00119,Company_119,Telecommunications,Startup (1-50),75,500000,USA,Marketing Director,Director,Inbound,29,27,83,2,0,0,4,4,8,11,137.5,5,1,3,0,0,Proposal,1,6,0,0,2025-09-25,2025-10-21,0,0
+LEAD_00120,Company_120,Retail,Enterprise (5000+),75,50000000,India,CFO,Specialist,Inbound,32,8,2,8,1,0,3,0,4,1,25.0,9,3,0,0,0,Initial Contact,1,1,0,0,2025-10-13,2025-11-22,0,0
+LEAD_00121,Company_121,Telecommunications,Enterprise (5000+),1500,5000000,Singapore,Procurement Manager,Director,Cold Email,35,2,50,5,2,0,1,4,12,6,50.0,0,3,4,2,0,Proposal,1,2,1,1,2025-03-20,2025-04-27,0,0
+LEAD_00122,Company_122,Retail,Large (1000-5000),7500,2000000,USA,Operations Manager,C-Level,Partner,17,14,85,8,2,1,2,0,10,0,0.0,9,4,1,2,0,Discovery,1,11,1,0,2025-10-30,2026-04-14,0,0
+LEAD_00123,Company_123,Finance,Small (51-250),75,500000,Canada,Operations Manager,C-Level,Content,36,15,46,4,1,0,2,0,7,5,71.43,0,1,0,0,0,Proposal,1,9,0,1,2025-08-02,2025-08-09,0,0
+LEAD_00124,Company_124,Energy,Startup (1-50),500,500000000,Singapore,CFO,C-Level,Referral,18,17,67,6,0,0,1,4,6,5,83.33,3,3,1,0,0,Not Started,1,9,0,0,2025-08-18,2026-01-23,0,0
+LEAD_00125,Company_125,Retail,Large (1000-5000),75,5000000,Canada,Operations Manager,Director,Referral,46,13,91,3,0,0,1,0,5,2,40.0,1,1,0,2,0,Not Started,0,3,1,0,2025-07-07,2025-11-04,0,0
+LEAD_00126,Company_126,Telecommunications,Medium (251-1000),1500,5000000,USA,CTO,Manager,Content,27,2,75,6,2,0,3,1,4,1,25.0,6,1,4,2,0,Negotiation,0,6,1,1,2025-04-03,2025-08-28,0,0
+LEAD_00127,Company_127,Finance,Large (1000-5000),75,2000000,USA,CEO,Director,Trade Show,39,11,37,0,1,0,2,0,7,11,157.14,1,3,0,2,0,Initial Contact,1,1,0,0,2025-11-12,2025-12-17,0,0
+LEAD_00128,Company_128,Technology,Large (1000-5000),500,50000000,India,VP Sales,Manager,Cold Email,19,8,114,6,1,0,2,3,12,1,8.33,9,0,1,0,0,Demo,1,2,0,1,2024-12-27,2025-06-06,0,0
+LEAD_00129,Company_129,Manufacturing,Small (51-250),25,10000000,USA,CEO,Director,Google Ads,48,27,35,7,0,0,0,0,5,13,260.0,1,3,3,2,0,Negotiation,1,6,1,0,2025-02-03,2025-07-14,0,0
+LEAD_00130,Company_130,Manufacturing,Medium (251-1000),7500,10000000,Singapore,Procurement Manager,Director,Inbound,32,6,110,4,0,0,4,3,5,12,240.0,4,4,1,1,1,Not Started,1,6,1,1,2025-03-14,2025-05-31,0,0
+LEAD_00131,Company_131,Manufacturing,Large (1000-5000),1500,5000000,Australia,VP Sales,C-Level,LinkedIn,11,8,40,1,0,0,4,0,1,8,800.0,3,2,2,0,1,Not Started,1,9,0,1,2024-11-24,2025-01-01,0,0
+LEAD_00132,Company_132,Retail,Startup (1-50),25,100000000,Singapore,VP Sales,Specialist,Referral,14,12,68,4,1,0,0,0,2,10,500.0,7,3,2,2,0,Initial Contact,0,2,0,1,2025-08-25,2026-01-10,0,0
+LEAD_00133,Company_133,Technology,Startup (1-50),25,100000000,Singapore,CEO,Specialist,LinkedIn,40,17,12,5,0,0,4,4,5,4,80.0,3,1,2,0,0,Not Started,0,11,1,1,2025-04-30,2025-05-28,0,0
+LEAD_00134,Company_134,Retail,Enterprise (5000+),25,2000000,India,CFO,Manager,Google Ads,38,4,86,1,0,1,1,1,13,6,46.15,5,1,2,1,0,Not Started,0,0,1,1,2025-04-15,2025-07-24,0,0
+LEAD_00135,Company_135,Energy,Medium (251-1000),150,10000000,India,VP Sales,Specialist,Partner,1,12,57,5,2,0,4,1,3,11,366.67,4,3,4,0,1,Initial Contact,0,11,1,0,2025-03-24,2025-05-01,0,0
+LEAD_00136,Company_136,Retail,Medium (251-1000),7500,5000000,USA,CEO,Director,LinkedIn,28,3,49,5,0,0,4,2,14,4,28.57,1,2,3,2,0,Not Started,0,2,1,1,2025-01-04,2025-05-28,0,0
+LEAD_00137,Company_137,Technology,Enterprise (5000+),3000,50000000,UK,VP Sales,Director,Google Ads,40,1,29,0,0,0,0,4,13,6,46.15,7,3,3,1,0,Demo,1,4,0,1,2025-03-07,2025-07-09,0,0
+LEAD_00138,Company_138,Technology,Large (1000-5000),7500,10000000,UK,Marketing Director,C-Level,Inbound,9,15,61,0,1,0,3,4,2,12,600.0,1,2,1,1,1,Discovery,1,6,1,0,2025-08-03,2025-12-30,0,0
+LEAD_00139,Company_139,Energy,Medium (251-1000),150,5000000,India,CFO,C-Level,Content,1,8,100,9,1,0,4,1,14,3,21.43,8,2,0,2,0,Negotiation,0,3,0,0,2025-03-09,2025-06-09,0,0
+LEAD_00140,Company_140,Technology,Startup (1-50),3000,5000000,USA,CTO,Specialist,Trade Show,10,8,24,2,2,0,4,4,14,7,50.0,8,4,1,2,0,Demo,0,10,1,1,2025-02-11,2025-05-19,0,0
+LEAD_00141,Company_141,Telecommunications,Startup (1-50),7500,500000,UK,VP Sales,Manager,Inbound,12,5,111,9,0,1,3,1,4,12,300.0,2,1,1,2,0,Demo,0,10,0,0,2025-04-14,2025-04-20,0,0
+LEAD_00142,Company_142,Technology,Small (51-250),25,50000000,USA,Marketing Director,Specialist,Referral,9,10,26,9,2,0,0,4,4,10,250.0,3,1,1,0,0,Discovery,0,0,1,0,2025-08-29,2026-02-14,0,0
+LEAD_00143,Company_143,Manufacturing,Medium (251-1000),1500,500000,USA,CTO,Specialist,Google Ads,13,21,50,2,1,0,3,0,4,13,325.0,7,2,1,0,1,Negotiation,0,5,0,1,2025-08-05,2025-12-10,0,0
+LEAD_00144,Company_144,Telecommunications,Large (1000-5000),3000,2000000,USA,CTO,Specialist,LinkedIn,17,23,77,3,2,0,0,1,4,9,225.0,8,1,3,0,1,Demo,0,1,0,0,2025-09-12,2025-09-27,0,0
+LEAD_00145,Company_145,Telecommunications,Enterprise (5000+),500,500000,Germany,Procurement Manager,Specialist,Referral,8,21,56,1,1,0,1,1,3,12,400.0,2,0,0,2,0,Not Started,0,11,0,0,2025-08-15,2025-12-01,0,0
+LEAD_00146,Company_146,Energy,Enterprise (5000+),500,500000000,Singapore,VP Sales,Director,Trade Show,38,0,111,8,2,0,0,3,13,10,76.92,4,2,1,2,0,Discovery,0,2,0,1,2025-04-22,2025-08-31,0,0
+LEAD_00147,Company_147,Healthcare,Large (1000-5000),75,500000,USA,CEO,Manager,Content,27,3,46,9,2,0,1,4,12,9,75.0,7,1,3,0,0,Negotiation,1,3,1,0,2025-02-07,2025-03-22,0,0
+LEAD_00148,Company_148,Healthcare,Small (51-250),3000,500000000,Germany,VP Sales,Director,Partner,2,12,117,6,0,0,1,4,7,6,85.71,2,0,1,1,0,Proposal,0,5,1,1,2025-03-28,2025-05-14,0,0
+LEAD_00149,Company_149,Technology,Enterprise (5000+),1500,10000000,India,Marketing Director,Manager,Referral,19,22,99,6,2,0,0,1,9,9,100.0,6,4,2,0,0,Initial Contact,0,5,0,0,2025-11-12,2026-02-19,0,0
+LEAD_00150,Company_150,Telecommunications,Medium (251-1000),150,100000000,UK,CTO,C-Level,Partner,5,12,38,5,0,0,2,0,12,14,116.67,7,1,1,1,0,Not Started,0,6,0,0,2025-01-30,2025-02-13,0,0
+LEAD_00151,Company_151,Healthcare,Small (51-250),25,5000000,Singapore,VP Sales,Specialist,Google Ads,26,12,15,2,0,1,0,0,5,4,80.0,9,0,1,2,0,Discovery,0,4,1,0,2025-05-15,2025-10-19,0,0
+LEAD_00152,Company_152,Healthcare,Medium (251-1000),75,500000000,Australia,CEO,Director,Trade Show,1,1,119,5,0,0,4,0,4,10,250.0,2,3,4,2,0,Initial Contact,1,6,1,1,2025-08-31,2026-01-10,1,18382
+LEAD_00153,Company_153,Technology,Startup (1-50),500,50000000,UK,Procurement Manager,Manager,LinkedIn,28,8,21,7,0,0,4,4,11,5,45.45,1,3,2,0,0,Proposal,1,1,1,0,2025-08-04,2026-01-05,0,0
+LEAD_00154,Company_154,Healthcare,Small (51-250),150,500000,Singapore,VP Sales,C-Level,Trade Show,37,23,84,7,2,0,2,3,2,4,200.0,9,0,0,0,0,Demo,0,0,1,0,2025-01-03,2025-04-28,0,0
+LEAD_00155,Company_155,Retail,Enterprise (5000+),150,500000000,Australia,CFO,C-Level,Trade Show,2,7,53,8,1,0,1,1,2,6,300.0,6,2,1,2,0,Demo,1,11,1,0,2025-09-14,2026-02-01,0,0
+LEAD_00156,Company_156,Finance,Small (51-250),25,50000000,UK,Procurement Manager,Specialist,Cold Email,15,6,20,0,1,0,2,2,5,11,220.0,8,2,0,0,0,Negotiation,0,9,0,0,2025-05-30,2025-06-01,0,0
+LEAD_00157,Company_157,Energy,Small (51-250),3000,100000000,Singapore,CEO,Manager,Trade Show,29,3,71,0,1,0,4,3,7,1,14.29,0,1,2,2,0,Discovery,1,7,1,0,2024-12-09,2025-05-03,0,0
+LEAD_00158,Company_158,Finance,Small (51-250),500,100000000,UK,Marketing Director,Director,Trade Show,39,17,112,2,2,0,2,2,10,4,40.0,2,3,1,2,0,Discovery,0,0,0,0,2024-12-04,2025-01-08,0,0
+LEAD_00159,Company_159,Technology,Small (51-250),1500,500000,UK,CTO,Specialist,Inbound,1,2,15,2,0,0,0,3,10,14,140.0,4,2,4,1,0,Negotiation,0,11,1,1,2024-12-27,2025-01-06,0,0
+LEAD_00160,Company_160,Manufacturing,Medium (251-1000),150,2000000,Australia,VP Sales,Director,Referral,16,27,58,9,1,0,2,0,9,9,100.0,2,2,3,0,0,Initial Contact,1,1,1,0,2025-10-08,2026-01-28,0,0
+LEAD_00161,Company_161,Energy,Startup (1-50),25,500000,UK,CEO,C-Level,LinkedIn,40,5,118,7,2,1,1,4,13,14,107.69,0,3,4,2,0,Demo,1,10,0,1,2025-05-17,2025-11-04,0,0
+LEAD_00162,Company_162,Technology,Large (1000-5000),1500,10000000,UK,Procurement Manager,Director,Inbound,11,11,30,9,0,0,0,2,7,2,28.57,6,4,4,0,0,Demo,1,11,0,1,2025-01-22,2025-02-12,0,0
+LEAD_00163,Company_163,Telecommunications,Small (51-250),3000,500000000,Australia,CFO,Director,Inbound,34,11,41,0,1,0,3,3,5,8,160.0,6,2,3,1,0,Discovery,0,9,0,0,2025-05-04,2025-05-19,0,0
+LEAD_00164,Company_164,Manufacturing,Enterprise (5000+),500,5000000,India,CEO,Specialist,Referral,42,20,73,1,0,0,4,4,10,12,120.0,9,0,3,1,1,Discovery,0,5,0,0,2025-10-12,2026-03-24,0,0
+LEAD_00165,Company_165,Finance,Small (51-250),3000,2000000,USA,Operations Manager,Director,Referral,0,27,31,1,1,0,4,2,10,5,50.0,7,1,3,0,0,Negotiation,1,0,0,1,2025-04-14,2025-08-04,0,0
+LEAD_00166,Company_166,Technology,Enterprise (5000+),150,500000,Canada,CFO,Specialist,Google Ads,44,7,58,2,1,0,2,1,10,12,120.0,4,2,1,0,0,Proposal,0,9,1,1,2025-01-17,2025-05-23,0,0
+LEAD_00167,Company_167,Telecommunications,Medium (251-1000),1500,50000000,Germany,Procurement Manager,C-Level,Referral,14,21,33,5,1,0,0,3,6,9,150.0,9,2,0,2,0,Initial Contact,0,2,0,0,2025-11-16,2026-02-09,0,0
+LEAD_00168,Company_168,Energy,Enterprise (5000+),1500,2000000,Canada,Marketing Director,Specialist,Cold Email,25,21,8,0,0,0,3,1,11,2,18.18,4,4,0,1,0,Not Started,0,6,0,1,2025-07-22,2025-10-15,0,0
+LEAD_00169,Company_169,Energy,Large (1000-5000),1500,500000000,Canada,CTO,Specialist,Cold Email,36,0,80,1,2,0,0,0,12,6,50.0,4,0,3,1,0,Proposal,0,11,1,0,2024-12-19,2025-06-09,0,0
+LEAD_00170,Company_170,Education,Startup (1-50),150,2000000,Singapore,Procurement Manager,Manager,Inbound,20,3,10,0,0,0,4,1,3,3,100.0,0,1,4,1,0,Proposal,0,7,1,0,2025-09-04,2025-09-09,0,0
+LEAD_00171,Company_171,Telecommunications,Enterprise (5000+),150,500000000,USA,Marketing Director,Director,Partner,48,20,95,4,1,0,0,1,5,13,260.0,9,2,2,0,0,Discovery,0,3,0,0,2025-05-25,2025-09-19,0,0
+LEAD_00172,Company_172,Retail,Enterprise (5000+),3000,500000,Singapore,VP Sales,C-Level,Google Ads,30,27,9,6,0,0,3,3,8,2,25.0,4,1,3,2,0,Discovery,0,11,1,1,2025-07-10,2025-12-03,0,0
+LEAD_00173,Company_173,Healthcare,Startup (1-50),75,500000000,USA,CEO,Specialist,Partner,24,10,85,7,2,0,2,0,1,7,700.0,5,3,4,0,0,Discovery,1,2,0,1,2025-01-13,2025-06-11,0,0
+LEAD_00174,Company_174,Manufacturing,Large (1000-5000),3000,2000000,Australia,Operations Manager,C-Level,Partner,22,2,16,9,0,0,1,1,12,12,100.0,0,2,4,0,0,Proposal,0,0,0,1,2025-04-05,2025-06-16,0,0
+LEAD_00175,Company_175,Telecommunications,Small (51-250),500,50000000,Australia,CFO,Manager,Inbound,23,12,67,0,2,0,0,4,1,3,300.0,6,2,1,0,1,Initial Contact,0,11,0,0,2025-02-17,2025-05-02,0,0
+LEAD_00176,Company_176,Education,Enterprise (5000+),25,100000000,USA,CFO,Director,Content,37,24,47,6,2,0,1,2,7,10,142.86,0,3,1,2,0,Discovery,0,8,0,0,2025-06-21,2025-08-11,1,383140
+LEAD_00177,Company_177,Healthcare,Startup (1-50),1500,2000000,UK,CEO,Specialist,Inbound,27,16,51,4,0,0,4,1,14,0,0.0,1,4,0,0,1,Demo,1,9,0,0,2025-06-09,2025-11-25,0,0
+LEAD_00178,Company_178,Healthcare,Medium (251-1000),75,500000000,India,Operations Manager,Director,LinkedIn,20,21,110,9,1,0,2,0,5,5,100.0,1,2,0,1,1,Initial Contact,0,5,1,1,2025-02-03,2025-02-27,0,0
+LEAD_00179,Company_179,Technology,Startup (1-50),25,100000000,UK,CEO,Manager,LinkedIn,42,21,24,0,2,0,2,1,14,9,64.29,4,1,2,1,0,Demo,1,5,1,0,2025-08-03,2026-01-02,0,0
+LEAD_00180,Company_180,Healthcare,Medium (251-1000),75,500000000,India,VP Sales,Manager,Referral,17,9,20,2,0,0,0,2,5,10,200.0,9,0,2,1,0,Initial Contact,0,8,0,0,2025-07-17,2025-08-24,0,0
+LEAD_00181,Company_181,Retail,Large (1000-5000),7500,50000000,Singapore,Marketing Director,C-Level,Referral,35,20,100,6,2,0,2,0,1,10,1000.0,6,1,2,2,0,Discovery,1,0,0,0,2025-03-25,2025-05-08,0,0
+LEAD_00182,Company_182,Energy,Small (51-250),3000,500000000,India,Procurement Manager,Specialist,Content,34,11,101,9,1,0,0,3,9,0,0.0,0,4,2,0,1,Not Started,0,5,0,1,2025-01-14,2025-06-25,0,0
+LEAD_00183,Company_183,Education,Startup (1-50),150,500000,Singapore,CFO,C-Level,Referral,44,14,112,0,0,0,0,0,1,4,400.0,9,0,4,2,1,Negotiation,0,11,1,0,2024-12-10,2025-02-23,0,0
+LEAD_00184,Company_184,Healthcare,Enterprise (5000+),1500,5000000,Australia,VP Sales,Manager,LinkedIn,8,20,64,6,0,0,1,3,5,6,120.0,0,1,4,0,0,Discovery,1,4,1,0,2025-06-27,2025-09-30,0,0
+LEAD_00185,Company_185,Technology,Large (1000-5000),3000,2000000,Canada,Marketing Director,Director,Partner,37,9,62,4,0,0,2,0,10,14,140.0,0,1,0,1,1,Proposal,1,10,0,0,2025-03-13,2025-04-05,0,0
+LEAD_00186,Company_186,Retail,Startup (1-50),25,5000000,Australia,VP Sales,C-Level,Inbound,29,13,88,0,1,0,0,2,9,5,55.56,5,3,1,0,0,Not Started,0,5,0,1,2025-05-21,2025-09-22,0,0
+LEAD_00187,Company_187,Finance,Enterprise (5000+),7500,500000000,Australia,Operations Manager,C-Level,Trade Show,43,12,50,0,2,0,1,2,14,13,92.86,1,4,1,0,0,Proposal,0,10,0,1,2025-01-15,2025-04-11,0,0
+LEAD_00188,Company_188,Energy,Startup (1-50),7500,50000000,Canada,CFO,Director,Cold Email,33,4,35,0,0,1,3,0,4,1,25.0,0,3,3,0,1,Initial Contact,0,7,0,1,2025-01-18,2025-03-02,0,0
+LEAD_00189,Company_189,Energy,Medium (251-1000),7500,2000000,India,Procurement Manager,C-Level,Trade Show,31,5,80,8,2,0,1,1,13,10,76.92,5,0,4,2,1,Proposal,1,4,0,0,2025-09-09,2025-10-19,0,0
+LEAD_00190,Company_190,Education,Startup (1-50),25,500000000,India,CEO,Director,Trade Show,2,23,104,2,2,0,1,2,8,3,37.5,1,3,2,0,0,Not Started,0,1,0,0,2025-04-15,2025-06-01,0,0
+LEAD_00191,Company_191,Energy,Startup (1-50),25,100000000,Singapore,CEO,Specialist,LinkedIn,2,1,87,4,1,1,0,3,6,10,166.67,5,4,2,0,1,Not Started,0,11,0,1,2025-04-27,2025-10-13,0,0
+LEAD_00192,Company_192,Healthcare,Startup (1-50),25,10000000,UK,Marketing Director,Director,Trade Show,27,21,65,9,0,1,4,3,11,14,127.27,9,2,3,0,1,Discovery,0,11,0,0,2025-05-31,2025-11-22,0,0
+LEAD_00193,Company_193,Technology,Large (1000-5000),25,500000000,Singapore,Procurement Manager,Specialist,Inbound,43,16,103,8,2,0,4,4,3,1,33.33,7,2,1,2,1,Demo,1,1,0,0,2025-07-02,2025-07-22,0,0
+LEAD_00194,Company_194,Energy,Startup (1-50),7500,5000000,UK,CTO,Director,Content,14,3,14,5,0,0,4,3,4,10,250.0,1,0,2,2,1,Discovery,1,9,0,0,2025-02-21,2025-06-10,1,25065
+LEAD_00195,Company_195,Energy,Enterprise (5000+),7500,2000000,Australia,Operations Manager,Manager,Google Ads,40,13,95,8,0,0,1,4,2,0,0.0,8,2,1,2,1,Initial Contact,1,4,1,1,2025-04-20,2025-06-27,0,0
+LEAD_00196,Company_196,Finance,Medium (251-1000),75,5000000,Canada,Marketing Director,Manager,Referral,22,9,38,7,1,0,0,0,1,14,1400.0,7,3,3,0,0,Proposal,0,2,1,0,2025-02-24,2025-03-20,0,0
+LEAD_00197,Company_197,Finance,Medium (251-1000),3000,2000000,Australia,CTO,Specialist,Google Ads,39,2,69,7,0,0,2,0,13,2,15.38,9,0,1,1,1,Demo,1,9,1,1,2025-10-31,2025-12-06,0,0
+LEAD_00198,Company_198,Manufacturing,Startup (1-50),1500,500000000,USA,VP Sales,Specialist,Partner,10,24,0,0,0,0,1,0,14,2,14.29,0,4,1,1,0,Negotiation,1,2,1,1,2025-09-15,2025-10-30,0,0
+LEAD_00199,Company_199,Retail,Large (1000-5000),150,500000,India,Operations Manager,Manager,Inbound,47,2,110,8,2,0,1,1,8,14,175.0,6,0,1,1,1,Not Started,1,7,0,0,2025-01-21,2025-05-31,1,357614
+LEAD_00200,Company_200,Healthcare,Large (1000-5000),7500,100000000,UK,VP Sales,Specialist,Inbound,31,14,22,5,1,1,0,1,1,11,1100.0,9,0,2,0,0,Demo,0,6,0,0,2025-06-26,2025-07-24,0,0
+LEAD_00201,Company_201,Energy,Enterprise (5000+),150,500000000,Singapore,Procurement Manager,Director,Cold Email,35,5,38,8,0,0,3,4,14,6,42.86,5,1,0,1,0,Demo,0,0,1,1,2025-06-08,2025-11-09,0,0
+LEAD_00202,Company_202,Telecommunications,Startup (1-50),3000,5000000,Canada,CFO,Director,Inbound,32,16,56,2,2,0,1,3,13,0,0.0,5,1,4,1,0,Discovery,1,11,0,1,2025-01-14,2025-02-06,0,0
+LEAD_00203,Company_203,Energy,Medium (251-1000),3000,10000000,UK,Operations Manager,Manager,Referral,23,11,80,2,1,0,3,3,11,8,72.73,5,0,1,1,0,Negotiation,0,11,0,1,2025-11-14,2026-04-27,0,0
+LEAD_00204,Company_204,Technology,Large (1000-5000),150,10000000,Singapore,CTO,C-Level,Inbound,38,21,33,5,1,0,3,0,1,10,1000.0,5,2,1,0,0,Not Started,0,4,0,1,2025-11-06,2026-02-05,0,0
+LEAD_00205,Company_205,Manufacturing,Startup (1-50),7500,50000000,India,CFO,Director,Trade Show,33,19,40,8,2,0,4,2,4,5,125.0,9,1,1,1,1,Initial Contact,1,8,0,0,2025-07-11,2025-11-22,0,0
+LEAD_00206,Company_206,Retail,Large (1000-5000),150,2000000,Australia,CEO,Specialist,Cold Email,27,23,92,6,2,0,0,1,10,3,30.0,6,4,0,1,1,Initial Contact,1,3,0,1,2024-12-13,2025-05-25,0,0
+LEAD_00207,Company_207,Telecommunications,Large (1000-5000),75,5000000,India,CTO,C-Level,Referral,36,28,72,2,2,0,3,1,12,2,16.67,2,3,3,0,0,Demo,1,0,0,0,2025-03-22,2025-07-03,1,24425
+LEAD_00208,Company_208,Manufacturing,Medium (251-1000),500,50000000,Germany,Marketing Director,C-Level,Content,6,10,12,2,2,0,0,0,10,14,140.0,5,1,2,2,1,Demo,1,7,1,1,2025-04-03,2025-05-11,0,0
+LEAD_00209,Company_209,Education,Small (51-250),7500,5000000,USA,CEO,Director,Content,3,24,69,1,2,0,4,1,6,2,33.33,2,0,0,1,1,Proposal,0,4,0,1,2025-04-06,2025-09-16,0,0
+LEAD_00210,Company_210,Retail,Enterprise (5000+),7500,2000000,Germany,CEO,Director,Content,36,3,5,8,0,1,0,0,9,1,11.11,6,2,1,2,0,Negotiation,0,1,1,1,2025-06-11,2025-09-13,0,0
+LEAD_00211,Company_211,Energy,Enterprise (5000+),1500,500000000,Canada,Marketing Director,C-Level,Content,0,25,83,2,0,0,1,4,1,1,100.0,6,3,0,1,0,Not Started,0,11,0,1,2025-02-10,2025-04-04,0,0
+LEAD_00212,Company_212,Energy,Medium (251-1000),25,500000000,UK,Operations Manager,C-Level,Trade Show,0,27,51,4,1,0,3,3,7,13,185.71,7,1,0,0,1,Demo,0,0,1,1,2025-03-02,2025-04-09,0,0
+LEAD_00213,Company_213,Retail,Large (1000-5000),500,10000000,Canada,CEO,Manager,Inbound,46,25,116,8,0,0,0,2,10,11,110.0,1,2,0,2,0,Proposal,0,11,0,0,2025-07-12,2025-08-24,0,0
+LEAD_00214,Company_214,Energy,Startup (1-50),3000,500000000,Australia,Procurement Manager,Specialist,Google Ads,19,5,2,7,0,0,2,3,11,12,109.09,8,2,3,2,1,Negotiation,0,11,0,1,2025-04-09,2025-07-21,0,0
+LEAD_00215,Company_215,Healthcare,Large (1000-5000),7500,500000000,Singapore,CTO,Manager,Referral,18,0,80,1,0,0,0,3,5,9,180.0,4,2,4,2,1,Not Started,0,11,0,0,2025-03-07,2025-06-29,0,0
+LEAD_00216,Company_216,Retail,Medium (251-1000),150,500000,India,CFO,Director,Trade Show,28,19,62,2,2,0,3,4,12,4,33.33,8,0,2,2,1,Initial Contact,1,2,0,1,2025-03-31,2025-04-04,0,0
+LEAD_00217,Company_217,Manufacturing,Enterprise (5000+),500,10000000,Germany,CEO,Manager,Content,9,22,48,1,1,0,4,1,8,8,100.0,9,4,3,1,0,Proposal,1,8,0,0,2024-12-19,2024-12-24,0,0
+LEAD_00218,Company_218,Retail,Large (1000-5000),1500,50000000,Germany,CTO,Manager,Partner,17,27,75,7,1,0,4,2,14,1,7.14,4,2,3,1,0,Negotiation,1,0,0,0,2025-01-08,2025-03-17,0,0
+LEAD_00219,Company_219,Telecommunications,Enterprise (5000+),3000,100000000,Australia,VP Sales,Manager,Inbound,27,15,111,5,1,0,3,1,7,1,14.29,6,3,4,2,0,Proposal,1,3,0,1,2025-10-27,2026-02-27,0,0
+LEAD_00220,Company_220,Energy,Startup (1-50),25,500000,Germany,CTO,Manager,Google Ads,34,14,46,5,1,0,1,3,4,11,275.0,8,1,3,1,0,Demo,1,7,0,1,2025-02-22,2025-08-14,1,285255
+LEAD_00221,Company_221,Healthcare,Enterprise (5000+),25,50000000,Australia,CFO,Specialist,Partner,42,16,108,8,0,0,1,0,4,5,125.0,3,3,0,2,0,Discovery,1,7,1,0,2025-08-17,2025-11-05,0,0
+LEAD_00222,Company_222,Healthcare,Enterprise (5000+),1500,2000000,Canada,CTO,Specialist,Cold Email,46,7,54,7,0,0,4,3,6,12,200.0,1,0,0,2,0,Initial Contact,1,9,1,1,2025-07-01,2025-12-01,0,0
+LEAD_00223,Company_223,Education,Small (51-250),1500,500000,India,Marketing Director,C-Level,Partner,30,27,63,3,2,0,4,1,6,14,233.33,8,0,1,0,0,Demo,1,11,0,1,2025-05-22,2025-06-02,0,0
+LEAD_00224,Company_224,Manufacturing,Small (51-250),150,50000000,UK,CFO,Director,Cold Email,26,25,64,3,1,0,3,3,9,9,100.0,1,3,3,2,1,Demo,1,10,0,1,2025-04-28,2025-10-02,0,0
+LEAD_00225,Company_225,Finance,Small (51-250),7500,2000000,Singapore,Operations Manager,Manager,Cold Email,10,11,80,8,0,0,1,0,12,1,8.33,2,4,1,1,0,Negotiation,1,10,1,0,2025-08-31,2026-02-09,0,0
+LEAD_00226,Company_226,Finance,Enterprise (5000+),25,10000000,UK,VP Sales,C-Level,Content,48,26,66,0,0,0,4,4,5,11,220.0,9,0,2,2,0,Proposal,0,7,0,1,2025-02-19,2025-07-11,0,0
+LEAD_00227,Company_227,Retail,Medium (251-1000),3000,100000000,Canada,Marketing Director,C-Level,Cold Email,48,21,89,1,2,0,1,1,8,3,37.5,1,0,0,0,0,Initial Contact,0,9,0,1,2025-02-17,2025-06-17,0,0
+LEAD_00228,Company_228,Education,Enterprise (5000+),500,2000000,Singapore,Operations Manager,C-Level,LinkedIn,37,20,14,1,2,0,4,3,5,5,100.0,2,3,2,1,0,Demo,0,7,0,0,2025-04-26,2025-09-25,0,0
+LEAD_00229,Company_229,Technology,Medium (251-1000),3000,500000000,Germany,CTO,Specialist,Referral,4,9,99,5,2,0,0,1,2,4,200.0,5,0,4,0,0,Negotiation,0,3,0,1,2025-01-28,2025-07-14,0,0
+LEAD_00230,Company_230,Retail,Medium (251-1000),75,5000000,USA,CFO,Manager,Referral,7,26,31,3,0,0,2,4,6,0,0.0,2,4,0,0,1,Initial Contact,0,7,0,1,2025-10-12,2025-11-07,0,0
+LEAD_00231,Company_231,Education,Small (51-250),75,2000000,Canada,VP Sales,Manager,Content,33,14,95,9,0,0,0,3,9,14,155.56,9,4,2,2,0,Proposal,0,8,0,1,2025-02-05,2025-07-26,0,0
+LEAD_00232,Company_232,Manufacturing,Large (1000-5000),1500,2000000,Canada,Marketing Director,Director,LinkedIn,47,29,67,2,2,0,4,3,13,5,38.46,7,4,4,0,1,Demo,0,6,0,0,2025-07-19,2025-08-24,1,181871
+LEAD_00233,Company_233,Manufacturing,Startup (1-50),150,100000000,India,Operations Manager,Manager,Partner,11,8,17,2,1,0,2,1,3,0,0.0,5,1,2,0,0,Not Started,0,11,0,0,2024-11-21,2025-05-07,0,0
+LEAD_00234,Company_234,Manufacturing,Small (51-250),75,5000000,UK,Operations Manager,Manager,Trade Show,37,1,112,2,2,0,2,1,1,2,200.0,6,4,4,1,1,Demo,1,1,1,1,2025-02-10,2025-07-04,0,0
+LEAD_00235,Company_235,Manufacturing,Small (51-250),25,500000000,Canada,VP Sales,C-Level,Partner,0,4,82,5,2,0,4,0,1,9,900.0,0,4,4,0,1,Demo,0,8,0,0,2025-05-24,2025-09-23,0,0
+LEAD_00236,Company_236,Manufacturing,Large (1000-5000),3000,50000000,Canada,Procurement Manager,Director,Inbound,30,5,42,7,2,1,4,4,13,4,30.77,2,1,0,2,1,Initial Contact,1,10,0,1,2025-08-15,2025-10-13,0,0
+LEAD_00237,Company_237,Education,Startup (1-50),3000,50000000,Germany,CTO,Manager,Trade Show,3,6,115,6,2,0,1,0,3,13,433.33,2,2,1,2,1,Initial Contact,1,7,0,0,2025-05-13,2025-08-17,1,63257
+LEAD_00238,Company_238,Education,Enterprise (5000+),1500,2000000,Germany,VP Sales,Specialist,Cold Email,48,20,34,3,0,1,4,3,10,9,90.0,1,0,4,2,1,Initial Contact,0,4,0,0,2025-09-07,2025-09-13,0,0
+LEAD_00239,Company_239,Healthcare,Enterprise (5000+),7500,5000000,Singapore,Operations Manager,Manager,Google Ads,44,24,103,3,1,1,3,1,5,12,240.0,6,4,4,0,1,Initial Contact,1,11,0,0,2025-02-20,2025-05-29,0,0
+LEAD_00240,Company_240,Telecommunications,Small (51-250),7500,5000000,Australia,CEO,C-Level,Trade Show,49,0,77,9,2,0,4,3,3,4,133.33,8,0,0,1,0,Negotiation,0,2,0,1,2025-10-02,2025-11-27,0,0
+LEAD_00241,Company_241,Finance,Startup (1-50),500,500000000,Australia,Marketing Director,Specialist,Google Ads,4,22,57,1,1,0,3,3,9,12,133.33,3,3,1,2,0,Discovery,0,6,0,0,2024-12-18,2025-05-03,0,0
+LEAD_00242,Company_242,Energy,Small (51-250),1500,100000000,USA,VP Sales,C-Level,Referral,29,25,32,0,1,1,4,2,8,9,112.5,4,0,3,0,0,Negotiation,0,1,0,1,2025-04-24,2025-07-27,0,0
+LEAD_00243,Company_243,Manufacturing,Medium (251-1000),500,10000000,Australia,Procurement Manager,Manager,Google Ads,23,6,13,8,1,0,1,2,3,5,166.67,2,1,3,2,0,Demo,0,2,0,1,2025-07-27,2025-08-23,0,0
+LEAD_00244,Company_244,Technology,Small (51-250),7500,50000000,India,Operations Manager,Specialist,Referral,2,19,33,1,2,0,3,3,9,14,155.56,8,0,1,2,0,Negotiation,0,11,0,1,2025-10-28,2026-04-01,0,0
+LEAD_00245,Company_245,Energy,Small (51-250),1500,100000000,USA,CTO,Director,LinkedIn,10,24,60,7,0,0,0,1,13,11,84.62,3,0,2,1,0,Proposal,0,8,1,1,2025-08-14,2025-12-12,0,0
+LEAD_00246,Company_246,Education,Enterprise (5000+),1500,500000,Singapore,Operations Manager,Director,LinkedIn,44,29,118,8,2,0,3,3,6,9,150.0,4,0,0,2,1,Not Started,0,3,0,0,2024-12-27,2025-06-19,1,396134
+LEAD_00247,Company_247,Technology,Enterprise (5000+),1500,50000000,Germany,CTO,Specialist,Content,3,11,3,3,1,0,1,2,13,7,53.85,0,2,1,1,1,Initial Contact,0,3,0,0,2025-01-11,2025-06-29,0,0
+LEAD_00248,Company_248,Technology,Enterprise (5000+),7500,100000000,Australia,VP Sales,Specialist,Content,25,15,87,7,1,0,3,1,7,4,57.14,1,2,3,0,0,Proposal,0,2,0,0,2025-05-14,2025-06-08,0,0
+LEAD_00249,Company_249,Technology,Medium (251-1000),500,50000000,UK,CTO,C-Level,Cold Email,26,15,58,8,0,0,4,3,4,13,325.0,8,3,4,2,0,Not Started,1,4,0,1,2025-05-22,2025-08-16,0,0
+LEAD_00250,Company_250,Healthcare,Enterprise (5000+),500,10000000,Germany,CFO,Specialist,Trade Show,45,10,28,9,2,0,4,4,4,14,350.0,1,1,3,0,1,Proposal,0,2,1,1,2025-06-25,2025-11-18,0,0
+LEAD_00251,Company_251,Education,Startup (1-50),1500,500000,India,CFO,C-Level,Cold Email,42,20,82,9,1,1,1,4,12,10,83.33,4,0,4,0,0,Demo,0,8,0,0,2024-12-13,2024-12-25,1,202249
+LEAD_00252,Company_252,Technology,Large (1000-5000),75,10000000,Germany,CFO,Manager,Referral,26,3,5,4,0,0,2,3,13,0,0.0,7,0,0,0,1,Initial Contact,0,2,0,0,2025-10-28,2026-01-23,0,0
+LEAD_00253,Company_253,Manufacturing,Startup (1-50),150,500000000,India,Procurement Manager,C-Level,Cold Email,41,12,96,6,1,0,4,1,2,4,200.0,2,0,4,2,0,Proposal,0,1,0,1,2025-08-07,2026-02-02,0,0
+LEAD_00254,Company_254,Retail,Startup (1-50),7500,500000,India,Procurement Manager,Specialist,Google Ads,49,6,48,9,0,0,0,3,5,2,40.0,5,0,1,1,0,Demo,0,11,0,0,2025-06-10,2025-09-27,0,0
+LEAD_00255,Company_255,Technology,Enterprise (5000+),150,2000000,India,CEO,Specialist,Referral,5,3,39,3,0,0,1,3,8,3,37.5,3,2,4,2,0,Initial Contact,1,4,0,1,2025-09-14,2026-02-28,0,0
+LEAD_00256,Company_256,Healthcare,Large (1000-5000),150,100000000,Singapore,Procurement Manager,Manager,Content,14,14,82,0,2,0,3,2,7,14,200.0,6,3,2,0,1,Discovery,0,5,0,0,2025-02-03,2025-05-03,0,0
+LEAD_00257,Company_257,Energy,Large (1000-5000),500,500000,India,VP Sales,Specialist,LinkedIn,29,18,116,2,1,1,3,4,7,14,200.0,9,4,1,1,0,Demo,1,0,0,1,2025-02-04,2025-02-14,0,0
+LEAD_00258,Company_258,Education,Large (1000-5000),500,500000000,India,Operations Manager,Specialist,Content,41,8,64,4,2,0,0,2,6,12,200.0,2,1,0,0,0,Negotiation,1,11,1,0,2025-10-05,2025-12-18,0,0
+LEAD_00259,Company_259,Telecommunications,Medium (251-1000),75,500000000,UK,Operations Manager,Director,Trade Show,36,10,68,2,1,0,4,2,3,7,233.33,5,0,1,1,0,Initial Contact,0,10,0,0,2025-08-31,2025-11-16,0,0
+LEAD_00260,Company_260,Healthcare,Enterprise (5000+),150,10000000,USA,CEO,Director,Referral,36,7,26,6,2,0,1,3,5,6,120.0,9,3,2,2,0,Proposal,0,5,0,0,2025-06-26,2025-08-19,0,0
+LEAD_00261,Company_261,Technology,Large (1000-5000),150,50000000,Canada,Procurement Manager,Manager,Referral,41,0,79,8,1,0,0,2,13,10,76.92,8,4,0,1,1,Not Started,1,9,1,0,2025-04-12,2025-09-16,0,0
+LEAD_00262,Company_262,Education,Medium (251-1000),1500,500000,USA,CTO,C-Level,Google Ads,36,22,5,5,2,1,4,4,1,4,400.0,9,3,3,2,1,Proposal,1,2,1,0,2024-12-12,2025-03-24,0,0
+LEAD_00263,Company_263,Retail,Small (51-250),500,100000000,India,CEO,Director,Trade Show,34,24,103,9,0,0,1,2,7,1,14.29,0,2,2,0,0,Negotiation,0,3,0,0,2025-11-05,2026-04-23,0,0
+LEAD_00264,Company_264,Technology,Small (51-250),150,500000,UK,CTO,C-Level,LinkedIn,22,23,12,0,1,0,3,4,9,5,55.56,2,4,0,1,0,Negotiation,1,5,0,1,2025-07-22,2025-12-06,0,0
+LEAD_00265,Company_265,Healthcare,Medium (251-1000),3000,5000000,Germany,CTO,Specialist,Partner,5,7,111,6,1,0,1,2,1,10,1000.0,1,3,4,0,0,Proposal,1,7,1,0,2025-09-03,2026-02-15,0,0
+LEAD_00266,Company_266,Finance,Medium (251-1000),75,50000000,UK,Marketing Director,Director,Referral,3,12,63,2,0,1,2,4,13,5,38.46,7,2,1,1,1,Not Started,0,8,0,1,2025-01-02,2025-05-24,0,0
+LEAD_00267,Company_267,Manufacturing,Enterprise (5000+),3000,100000000,India,Operations Manager,Manager,Referral,17,21,61,4,2,0,1,2,2,9,450.0,6,3,0,2,1,Initial Contact,1,5,0,0,2025-01-29,2025-05-10,0,0
+LEAD_00268,Company_268,Telecommunications,Enterprise (5000+),3000,100000000,UK,CFO,Manager,Google Ads,8,26,98,9,1,0,2,2,3,9,300.0,1,3,1,1,0,Demo,0,6,1,1,2025-03-24,2025-06-05,0,0
+LEAD_00269,Company_269,Energy,Small (51-250),7500,2000000,Australia,Procurement Manager,Manager,Cold Email,48,3,18,3,1,0,1,1,3,13,433.33,5,4,4,1,1,Negotiation,0,4,0,1,2025-11-02,2026-01-13,0,0
+LEAD_00270,Company_270,Healthcare,Large (1000-5000),7500,10000000,UK,CTO,Director,Inbound,28,7,75,9,2,1,2,4,8,10,125.0,2,2,0,2,0,Negotiation,1,11,0,0,2025-03-09,2025-08-23,0,0
+LEAD_00271,Company_271,Education,Small (51-250),75,2000000,India,Marketing Director,C-Level,LinkedIn,12,2,79,4,0,0,3,4,7,5,71.43,7,0,3,2,1,Negotiation,1,8,0,0,2025-02-16,2025-08-03,0,0
+LEAD_00272,Company_272,Telecommunications,Large (1000-5000),3000,100000000,Singapore,Operations Manager,Specialist,Content,46,28,42,4,2,0,4,4,6,13,216.67,9,1,2,2,1,Not Started,0,3,0,0,2025-10-24,2025-12-17,0,0
+LEAD_00273,Company_273,Telecommunications,Large (1000-5000),150,50000000,Australia,CFO,C-Level,Trade Show,16,8,73,5,2,0,2,0,10,8,80.0,2,4,0,1,1,Discovery,0,9,1,0,2025-11-18,2025-11-21,0,0
+LEAD_00274,Company_274,Telecommunications,Enterprise (5000+),500,500000,UK,CTO,C-Level,Referral,44,28,88,9,2,0,2,2,10,10,100.0,9,2,4,0,1,Not Started,1,10,0,1,2024-12-02,2025-03-23,0,0
+LEAD_00275,Company_275,Technology,Startup (1-50),75,500000,Canada,CTO,Specialist,Referral,31,1,19,9,1,0,3,4,11,7,63.64,8,3,0,1,0,Initial Contact,1,5,1,1,2025-01-29,2025-07-09,0,0
+LEAD_00276,Company_276,Manufacturing,Startup (1-50),1500,50000000,Canada,CEO,Specialist,Content,47,1,94,5,0,0,2,0,4,7,175.0,0,2,1,1,1,Initial Contact,1,4,0,1,2025-01-12,2025-04-18,0,0
+LEAD_00277,Company_277,Technology,Medium (251-1000),3000,100000000,UK,CEO,Director,LinkedIn,21,27,67,7,0,1,0,1,9,0,0.0,4,1,0,0,0,Initial Contact,1,0,0,1,2024-11-22,2025-02-01,0,0
+LEAD_00278,Company_278,Education,Enterprise (5000+),75,500000000,Singapore,Operations Manager,Director,Inbound,3,12,43,7,2,0,3,4,1,4,400.0,2,1,3,2,0,Initial Contact,1,4,0,1,2025-03-26,2025-04-14,0,0
+LEAD_00279,Company_279,Technology,Large (1000-5000),25,500000,Germany,CFO,Director,Cold Email,4,14,22,8,1,1,0,4,11,6,54.55,5,0,0,1,0,Initial Contact,0,4,1,1,2025-11-07,2025-12-11,0,0
+LEAD_00280,Company_280,Finance,Startup (1-50),25,500000000,India,CTO,Director,Referral,36,27,1,7,2,0,3,0,2,5,250.0,9,0,2,0,1,Proposal,0,8,1,1,2025-05-20,2025-07-09,0,0
+LEAD_00281,Company_281,Manufacturing,Large (1000-5000),7500,500000,Canada,Operations Manager,Director,Inbound,40,22,119,1,1,0,2,2,14,4,28.57,1,1,0,2,0,Negotiation,0,0,0,0,2025-05-10,2025-11-01,0,0
+LEAD_00282,Company_282,Manufacturing,Startup (1-50),500,500000,Germany,Operations Manager,Specialist,LinkedIn,48,11,21,9,1,0,0,1,4,7,175.0,8,4,1,2,0,Not Started,1,4,0,0,2025-09-25,2025-11-10,0,0
+LEAD_00283,Company_283,Education,Startup (1-50),150,10000000,UK,VP Sales,C-Level,Content,12,25,114,0,1,0,2,4,3,2,66.67,5,4,0,1,0,Proposal,1,6,0,0,2025-04-04,2025-06-26,0,0
+LEAD_00284,Company_284,Energy,Startup (1-50),500,10000000,Germany,Procurement Manager,Director,Google Ads,33,3,56,9,1,1,3,2,1,5,500.0,6,3,3,2,0,Not Started,0,10,1,1,2025-10-23,2025-12-13,0,0
+LEAD_00285,Company_285,Finance,Enterprise (5000+),500,5000000,Australia,CEO,Director,Cold Email,44,25,100,1,0,0,2,1,5,14,280.0,4,0,4,2,0,Discovery,0,5,0,0,2025-01-04,2025-02-27,1,399957
+LEAD_00286,Company_286,Healthcare,Small (51-250),500,2000000,USA,CFO,C-Level,Trade Show,21,7,71,1,1,0,0,3,7,4,57.14,8,3,0,0,1,Demo,0,5,0,0,2025-09-10,2025-12-09,0,0
+LEAD_00287,Company_287,Technology,Large (1000-5000),500,50000000,Canada,CTO,Director,Referral,22,8,6,2,1,0,0,3,2,7,350.0,0,0,0,0,1,Negotiation,0,11,0,0,2025-04-24,2025-07-14,0,0
+LEAD_00288,Company_288,Retail,Enterprise (5000+),1500,50000000,UK,Operations Manager,C-Level,LinkedIn,2,22,77,9,2,0,2,1,5,3,60.0,4,1,2,2,0,Discovery,0,6,0,0,2025-05-20,2025-09-15,0,0
+LEAD_00289,Company_289,Technology,Enterprise (5000+),1500,50000000,India,CTO,C-Level,Google Ads,41,4,55,6,2,0,1,0,6,7,116.67,9,4,3,0,1,Proposal,0,5,0,1,2024-11-29,2025-05-04,0,0
+LEAD_00290,Company_290,Telecommunications,Enterprise (5000+),7500,5000000,Singapore,VP Sales,Specialist,Trade Show,33,23,118,1,0,0,3,1,11,9,81.82,5,4,4,2,1,Demo,0,4,0,0,2025-10-10,2025-10-29,0,0
+LEAD_00291,Company_291,Technology,Enterprise (5000+),75,10000000,Australia,CFO,Manager,Partner,31,19,66,0,2,1,3,1,7,13,185.71,6,1,1,1,0,Discovery,0,9,1,1,2025-03-05,2025-04-01,0,0
+LEAD_00292,Company_292,Healthcare,Enterprise (5000+),25,100000000,UK,Operations Manager,Specialist,LinkedIn,44,17,113,5,1,0,2,0,1,14,1400.0,3,3,0,0,1,Not Started,0,4,0,1,2024-12-11,2025-06-05,0,0
+LEAD_00293,Company_293,Technology,Medium (251-1000),500,500000000,India,CTO,Manager,LinkedIn,48,10,15,8,2,0,1,0,7,1,14.29,0,3,4,2,1,Demo,0,8,0,0,2025-08-28,2026-01-22,0,0
+LEAD_00294,Company_294,Finance,Large (1000-5000),7500,500000000,Singapore,CEO,Manager,Trade Show,20,14,118,2,0,0,0,2,4,8,200.0,7,2,1,2,0,Not Started,1,7,0,1,2025-10-05,2026-04-02,0,0
+LEAD_00295,Company_295,Finance,Enterprise (5000+),75,100000000,Singapore,Procurement Manager,Manager,Google Ads,45,27,82,5,2,1,4,2,8,12,150.0,9,0,3,0,0,Discovery,0,11,0,1,2025-06-14,2025-06-21,0,0
+LEAD_00296,Company_296,Manufacturing,Large (1000-5000),25,5000000,UK,VP Sales,Director,Partner,43,21,50,2,2,0,4,0,13,8,61.54,3,3,3,0,1,Proposal,1,9,1,0,2024-12-11,2025-05-17,0,0
+LEAD_00297,Company_297,Education,Medium (251-1000),3000,100000000,Australia,CFO,Specialist,Inbound,20,8,81,0,0,0,2,3,4,14,350.0,2,1,4,1,0,Not Started,1,3,0,0,2025-11-13,2026-05-03,0,0
+LEAD_00298,Company_298,Energy,Medium (251-1000),150,50000000,Germany,VP Sales,Manager,Inbound,43,16,115,4,0,0,1,3,6,13,216.67,6,3,1,2,0,Demo,0,3,0,0,2024-12-22,2025-03-01,0,0
+LEAD_00299,Company_299,Retail,Large (1000-5000),1500,2000000,Germany,CEO,C-Level,Content,10,26,79,9,1,0,1,1,9,9,100.0,1,4,3,1,0,Discovery,0,9,0,1,2025-07-07,2025-10-09,0,0
+LEAD_00300,Company_300,Telecommunications,Startup (1-50),3000,500000,Singapore,CFO,Director,Google Ads,38,25,71,3,2,0,3,4,5,9,180.0,7,0,4,1,0,Not Started,1,4,0,1,2025-05-21,2025-09-11,0,0
+LEAD_00301,Company_301,Technology,Small (51-250),25,500000000,Germany,VP Sales,Specialist,Cold Email,3,11,96,6,1,1,0,1,14,12,85.71,5,2,3,1,1,Proposal,1,2,0,0,2025-05-07,2025-08-22,0,0
+LEAD_00302,Company_302,Technology,Startup (1-50),3000,10000000,USA,Marketing Director,Manager,Referral,0,6,112,5,2,0,1,1,12,5,41.67,6,0,3,0,0,Negotiation,1,7,0,0,2025-06-01,2025-09-29,0,0
+LEAD_00303,Company_303,Healthcare,Startup (1-50),150,10000000,Singapore,CEO,C-Level,Trade Show,27,9,11,9,2,0,4,4,4,3,75.0,4,4,3,1,0,Proposal,1,6,0,0,2024-12-06,2025-04-21,0,0
+LEAD_00304,Company_304,Education,Startup (1-50),7500,5000000,Singapore,CEO,Specialist,Content,23,24,52,6,1,0,0,0,8,3,37.5,8,4,2,0,0,Proposal,0,4,1,1,2025-02-17,2025-08-06,0,0
+LEAD_00305,Company_305,Finance,Enterprise (5000+),25,10000000,India,CEO,Specialist,Partner,34,25,74,4,2,0,0,3,13,12,92.31,4,4,1,0,0,Negotiation,0,9,0,0,2025-09-03,2025-10-15,0,0
+LEAD_00306,Company_306,Retail,Medium (251-1000),3000,50000000,Germany,Marketing Director,Director,Trade Show,12,24,4,3,2,0,2,1,9,5,55.56,4,4,4,1,0,Proposal,0,2,0,1,2025-05-26,2025-06-08,0,0
+LEAD_00307,Company_307,Manufacturing,Startup (1-50),1500,500000000,Australia,Marketing Director,Specialist,Trade Show,46,9,26,6,2,0,1,4,4,4,100.0,2,1,4,1,0,Negotiation,0,4,1,0,2025-10-24,2026-03-27,0,0
+LEAD_00308,Company_308,Finance,Medium (251-1000),1500,100000000,Singapore,CTO,Director,Google Ads,33,26,11,6,0,0,2,2,3,5,166.67,0,2,1,2,1,Negotiation,0,2,0,1,2025-07-23,2025-08-10,0,0
+LEAD_00309,Company_309,Telecommunications,Large (1000-5000),75,50000000,Australia,Operations Manager,Manager,Referral,10,12,16,5,1,0,1,1,8,6,75.0,1,4,1,1,0,Not Started,1,9,0,1,2025-02-12,2025-03-26,0,0
+LEAD_00310,Company_310,Education,Small (51-250),3000,5000000,USA,Procurement Manager,Director,Cold Email,35,18,5,7,0,0,3,3,14,6,42.86,7,4,1,2,0,Not Started,0,4,0,1,2025-01-16,2025-03-08,0,0
+LEAD_00311,Company_311,Telecommunications,Large (1000-5000),500,50000000,India,VP Sales,C-Level,Inbound,16,10,96,3,1,0,2,0,5,8,160.0,0,3,1,1,0,Negotiation,0,0,0,0,2025-05-08,2025-08-29,0,0
+LEAD_00312,Company_312,Energy,Large (1000-5000),3000,100000000,UK,CTO,Director,LinkedIn,34,12,4,9,1,1,2,1,2,7,350.0,6,2,0,1,0,Discovery,1,5,0,1,2025-02-16,2025-07-10,0,0
+LEAD_00313,Company_313,Manufacturing,Enterprise (5000+),7500,2000000,Australia,VP Sales,C-Level,LinkedIn,17,20,56,4,2,0,4,1,10,12,120.0,4,0,4,1,0,Demo,1,9,0,0,2025-11-02,2026-02-11,0,0
+LEAD_00314,Company_314,Energy,Small (51-250),25,5000000,Singapore,Procurement Manager,Director,Trade Show,39,7,27,3,1,0,2,4,9,5,55.56,2,2,0,1,0,Discovery,0,3,1,0,2025-01-29,2025-02-01,0,0
+LEAD_00315,Company_315,Healthcare,Large (1000-5000),25,2000000,USA,Operations Manager,Specialist,Inbound,21,7,77,0,0,0,1,2,3,11,366.67,6,2,3,2,1,Negotiation,1,3,0,1,2025-02-22,2025-05-12,0,0
+LEAD_00316,Company_316,Telecommunications,Large (1000-5000),7500,500000,Canada,Marketing Director,Manager,Inbound,23,3,68,7,0,0,4,2,12,5,41.67,8,2,3,2,0,Demo,1,7,0,1,2025-09-28,2026-01-04,0,0
+LEAD_00317,Company_317,Healthcare,Small (51-250),3000,2000000,USA,Operations Manager,C-Level,Referral,18,14,117,0,0,0,2,0,2,14,700.0,1,4,4,1,1,Not Started,0,1,0,1,2025-01-30,2025-07-22,0,0
+LEAD_00318,Company_318,Technology,Small (51-250),7500,500000,USA,Marketing Director,Director,Partner,36,27,119,4,1,0,2,3,1,13,1300.0,7,4,3,1,0,Demo,0,3,0,0,2025-09-29,2026-02-26,0,0
+LEAD_00319,Company_319,Energy,Large (1000-5000),150,500000,India,Procurement Manager,Director,Partner,38,10,58,5,0,0,3,0,14,4,28.57,8,1,1,2,1,Negotiation,0,1,0,1,2025-04-18,2025-05-11,1,353190
+LEAD_00320,Company_320,Education,Small (51-250),7500,2000000,UK,Operations Manager,Director,Content,20,10,32,5,1,0,2,1,8,0,0.0,2,0,0,0,0,Not Started,0,0,0,1,2025-09-09,2025-11-07,0,0
+LEAD_00321,Company_321,Telecommunications,Large (1000-5000),1500,5000000,Canada,CTO,Specialist,Google Ads,7,0,61,4,0,0,0,1,11,8,72.73,1,3,1,0,1,Demo,0,9,0,1,2025-10-23,2026-02-13,1,309995
+LEAD_00322,Company_322,Retail,Large (1000-5000),7500,100000000,Germany,CFO,Specialist,Referral,27,16,49,2,0,0,4,2,3,8,266.67,6,2,3,0,0,Demo,1,2,1,1,2025-03-13,2025-05-20,0,0
+LEAD_00323,Company_323,Manufacturing,Enterprise (5000+),25,50000000,Germany,CTO,C-Level,Referral,4,14,111,4,1,0,0,3,7,8,114.29,4,0,0,2,0,Discovery,1,11,0,1,2025-10-16,2025-12-09,0,0
+LEAD_00324,Company_324,Finance,Startup (1-50),1500,50000000,Australia,VP Sales,C-Level,Google Ads,16,19,104,7,0,0,4,4,1,14,1400.0,4,0,1,2,0,Demo,1,7,1,0,2025-05-03,2025-06-29,0,0
+LEAD_00325,Company_325,Education,Large (1000-5000),25,100000000,USA,CTO,Specialist,Inbound,36,5,18,1,2,0,3,3,1,10,1000.0,9,1,4,0,1,Negotiation,1,5,1,1,2025-03-16,2025-08-14,0,0
+LEAD_00326,Company_326,Education,Medium (251-1000),75,500000000,India,Procurement Manager,C-Level,Partner,35,23,85,5,1,0,2,1,12,7,58.33,4,3,1,0,0,Initial Contact,1,11,0,1,2025-08-13,2025-12-02,0,0
+LEAD_00327,Company_327,Healthcare,Startup (1-50),500,500000000,India,CEO,Manager,Partner,18,21,68,8,1,0,2,4,9,12,133.33,3,2,3,1,0,Initial Contact,0,6,1,1,2025-01-16,2025-03-17,0,0
+LEAD_00328,Company_328,Energy,Startup (1-50),25,500000,Germany,VP Sales,Manager,Inbound,26,27,65,7,1,0,2,3,12,9,75.0,4,3,0,2,1,Initial Contact,0,1,1,0,2025-07-03,2025-09-14,0,0
+LEAD_00329,Company_329,Telecommunications,Startup (1-50),1500,500000,Australia,Operations Manager,Specialist,Partner,33,24,93,7,2,0,4,3,8,12,150.0,3,1,4,2,0,Negotiation,1,5,0,0,2025-08-29,2025-10-23,0,0
+LEAD_00330,Company_330,Telecommunications,Enterprise (5000+),75,5000000,Australia,VP Sales,C-Level,Trade Show,10,14,46,7,1,1,2,4,12,2,16.67,5,4,0,0,1,Initial Contact,0,7,1,0,2025-10-03,2026-01-28,0,0
+LEAD_00331,Company_331,Technology,Large (1000-5000),25,10000000,Australia,CFO,Director,Referral,44,8,38,6,0,0,0,1,13,0,0.0,3,0,4,0,0,Discovery,0,7,0,1,2025-02-15,2025-04-19,0,0
+LEAD_00332,Company_332,Technology,Enterprise (5000+),150,2000000,Canada,Marketing Director,Manager,LinkedIn,46,13,67,7,0,0,2,3,3,10,333.33,1,2,0,2,1,Negotiation,1,3,0,1,2025-03-17,2025-05-11,0,0
+LEAD_00333,Company_333,Manufacturing,Large (1000-5000),7500,500000,UK,Operations Manager,Specialist,Google Ads,11,17,32,5,0,0,3,4,6,11,183.33,8,4,3,1,0,Not Started,1,5,1,0,2025-05-27,2025-06-21,0,0
+LEAD_00334,Company_334,Healthcare,Enterprise (5000+),500,50000000,Canada,VP Sales,C-Level,Partner,20,25,12,1,1,0,0,1,11,11,100.0,1,1,4,0,0,Negotiation,0,4,0,1,2025-09-29,2025-10-25,0,0
+LEAD_00335,Company_335,Education,Enterprise (5000+),25,5000000,Singapore,Operations Manager,Specialist,Content,10,16,83,1,0,1,2,4,3,7,233.33,8,3,2,2,0,Negotiation,1,8,0,1,2025-09-02,2026-02-26,0,0
+LEAD_00336,Company_336,Telecommunications,Medium (251-1000),75,2000000,Singapore,Operations Manager,Director,Partner,38,17,53,7,1,0,2,4,13,6,46.15,9,0,0,2,1,Demo,0,7,0,1,2025-01-02,2025-03-06,0,0
+LEAD_00337,Company_337,Retail,Enterprise (5000+),150,5000000,UK,Operations Manager,Manager,Partner,27,4,6,0,0,0,1,3,12,12,100.0,5,2,0,1,0,Demo,1,1,1,0,2025-09-17,2026-03-09,0,0
+LEAD_00338,Company_338,Healthcare,Small (51-250),3000,2000000,Germany,Marketing Director,Specialist,Cold Email,4,19,78,5,2,0,4,1,4,4,100.0,8,4,1,1,0,Demo,0,11,1,1,2025-11-12,2026-01-24,0,0
+LEAD_00339,Company_339,Manufacturing,Medium (251-1000),75,2000000,UK,Procurement Manager,Specialist,Trade Show,16,19,86,5,2,0,0,3,1,9,900.0,8,4,4,0,1,Proposal,1,6,0,0,2025-04-20,2025-07-08,0,0
+LEAD_00340,Company_340,Manufacturing,Enterprise (5000+),7500,100000000,India,CTO,Specialist,Google Ads,19,8,13,3,2,0,1,0,5,6,120.0,2,0,2,0,0,Discovery,0,6,1,1,2025-10-26,2026-04-11,0,0
+LEAD_00341,Company_341,Healthcare,Startup (1-50),75,500000,Singapore,Operations Manager,Director,Cold Email,40,10,86,9,2,0,3,0,1,9,900.0,0,3,3,0,1,Negotiation,1,10,0,0,2025-03-09,2025-05-13,0,0
+LEAD_00342,Company_342,Manufacturing,Small (51-250),150,5000000,USA,CEO,Specialist,Cold Email,45,23,18,2,1,1,4,1,13,3,23.08,0,1,1,2,1,Negotiation,0,11,0,0,2025-03-22,2025-05-30,0,0
+LEAD_00343,Company_343,Healthcare,Small (51-250),75,5000000,USA,Procurement Manager,Director,Content,11,21,53,2,0,0,0,4,1,8,800.0,2,3,2,0,1,Demo,0,0,0,1,2025-05-06,2025-05-15,1,18816
+LEAD_00344,Company_344,Finance,Small (51-250),150,100000000,Germany,CFO,Director,Referral,5,0,92,0,2,0,2,3,10,10,100.0,4,3,4,2,1,Negotiation,0,0,1,0,2025-08-18,2026-01-21,0,0
+LEAD_00345,Company_345,Healthcare,Medium (251-1000),25,50000000,India,Marketing Director,Director,Content,16,17,119,2,1,1,0,3,11,9,81.82,2,3,2,0,0,Not Started,0,11,0,0,2025-04-27,2025-10-17,0,0
+LEAD_00346,Company_346,Energy,Enterprise (5000+),150,50000000,Canada,VP Sales,Manager,Referral,18,5,19,3,2,0,2,1,11,13,118.18,8,0,0,1,0,Negotiation,0,3,0,1,2025-11-05,2025-12-01,0,0
+LEAD_00347,Company_347,Healthcare,Enterprise (5000+),150,500000000,India,Marketing Director,Manager,Referral,25,26,28,4,2,1,4,1,14,1,7.14,8,0,0,1,1,Initial Contact,0,4,1,1,2025-05-26,2025-06-23,0,0
+LEAD_00348,Company_348,Manufacturing,Startup (1-50),500,500000,USA,VP Sales,Specialist,Google Ads,47,1,23,2,1,1,2,0,7,8,114.29,2,1,1,2,0,Not Started,1,3,1,1,2025-09-06,2025-10-16,1,481069
+LEAD_00349,Company_349,Telecommunications,Startup (1-50),150,500000,USA,Marketing Director,Specialist,Partner,43,14,81,5,1,0,3,2,12,8,66.67,2,3,4,1,0,Not Started,1,6,0,0,2025-08-08,2025-12-29,0,0
+LEAD_00350,Company_350,Energy,Small (51-250),150,10000000,Singapore,VP Sales,Manager,Google Ads,43,28,62,4,0,0,2,1,6,4,66.67,4,0,4,2,1,Negotiation,0,2,0,0,2025-01-30,2025-06-13,0,0
+LEAD_00351,Company_351,Manufacturing,Startup (1-50),3000,100000000,India,Operations Manager,C-Level,Trade Show,31,25,73,2,0,0,3,2,2,10,500.0,1,1,2,2,0,Proposal,1,6,1,0,2025-06-05,2025-07-02,0,0
+LEAD_00352,Company_352,Technology,Medium (251-1000),25,50000000,India,CTO,Manager,Referral,5,20,104,5,2,1,4,1,14,0,0.0,5,1,1,1,1,Demo,0,7,1,0,2025-07-28,2025-09-04,0,0
+LEAD_00353,Company_353,Technology,Enterprise (5000+),7500,2000000,USA,VP Sales,Director,Cold Email,35,13,56,5,2,0,4,4,11,6,54.55,6,3,4,2,1,Discovery,0,5,0,1,2025-10-12,2026-01-05,0,0
+LEAD_00354,Company_354,Telecommunications,Small (51-250),500,5000000,Canada,VP Sales,Manager,Partner,37,4,7,7,0,0,0,4,12,9,75.0,8,2,0,1,1,Discovery,0,5,1,0,2024-11-21,2025-01-24,0,0
+LEAD_00355,Company_355,Telecommunications,Startup (1-50),3000,500000,Germany,CEO,Director,LinkedIn,10,5,89,1,0,1,3,0,2,9,450.0,5,3,2,0,1,Initial Contact,0,7,1,0,2025-02-20,2025-03-22,0,0
+LEAD_00356,Company_356,Energy,Medium (251-1000),1500,5000000,Australia,VP Sales,Specialist,Trade Show,32,5,61,0,1,1,3,0,11,3,27.27,2,2,3,0,1,Discovery,0,7,1,0,2025-07-08,2025-10-15,0,0
+LEAD_00357,Company_357,Finance,Medium (251-1000),25,5000000,Germany,CEO,C-Level,Google Ads,23,29,28,3,0,0,1,2,7,8,114.29,4,1,0,1,1,Discovery,1,6,1,0,2025-04-02,2025-08-11,0,0
+LEAD_00358,Company_358,Telecommunications,Startup (1-50),25,10000000,India,CFO,Specialist,Content,22,21,73,6,0,0,1,1,1,5,500.0,3,0,1,1,0,Demo,0,5,0,1,2025-10-12,2025-10-24,0,0
+LEAD_00359,Company_359,Technology,Enterprise (5000+),1500,50000000,Germany,Operations Manager,Director,Trade Show,14,29,16,9,2,1,1,3,13,12,92.31,4,4,4,1,0,Demo,0,5,0,1,2025-02-02,2025-05-04,0,0
+LEAD_00360,Company_360,Healthcare,Startup (1-50),7500,500000,USA,CEO,Director,Trade Show,26,17,65,2,0,0,2,0,2,2,100.0,7,1,0,1,1,Proposal,0,9,0,0,2025-01-17,2025-02-16,0,0
+LEAD_00361,Company_361,Manufacturing,Small (51-250),150,5000000,USA,CTO,Director,Partner,10,13,5,2,2,1,1,3,12,5,41.67,7,0,3,0,1,Initial Contact,1,10,0,0,2025-10-04,2025-11-11,0,0
+LEAD_00362,Company_362,Technology,Startup (1-50),3000,500000,India,Procurement Manager,C-Level,Trade Show,49,9,57,4,0,0,3,3,8,12,150.0,5,1,3,2,0,Discovery,1,5,1,0,2025-10-15,2026-01-08,0,0
+LEAD_00363,Company_363,Technology,Medium (251-1000),75,2000000,India,Operations Manager,Manager,Trade Show,16,13,68,4,1,0,2,1,6,9,150.0,0,3,1,2,0,Proposal,1,7,1,1,2025-01-04,2025-03-05,0,0
+LEAD_00364,Company_364,Finance,Startup (1-50),500,10000000,Australia,CEO,Specialist,LinkedIn,13,12,27,9,0,0,4,2,14,5,35.71,7,2,0,0,0,Initial Contact,1,0,0,1,2025-08-17,2025-09-24,0,0
+LEAD_00365,Company_365,Energy,Enterprise (5000+),75,2000000,Australia,Operations Manager,Specialist,Inbound,26,29,61,2,0,0,0,1,2,4,200.0,7,1,2,2,0,Not Started,1,4,0,0,2024-11-24,2025-03-08,0,0
+LEAD_00366,Company_366,Energy,Large (1000-5000),1500,500000,Singapore,Operations Manager,Manager,Content,17,2,40,8,0,0,1,0,7,1,14.29,1,0,0,0,1,Discovery,1,2,0,0,2025-11-07,2026-03-30,0,0
+LEAD_00367,Company_367,Education,Startup (1-50),25,500000000,India,Operations Manager,Specialist,Content,27,29,68,3,2,0,4,3,4,9,225.0,3,3,3,2,1,Discovery,0,11,0,1,2025-06-27,2025-11-20,0,0
+LEAD_00368,Company_368,Finance,Enterprise (5000+),7500,500000,Canada,CFO,C-Level,Content,46,5,81,2,1,0,3,1,2,9,450.0,1,4,1,1,0,Demo,1,7,0,1,2025-09-16,2025-10-15,1,12175
+LEAD_00369,Company_369,Healthcare,Enterprise (5000+),25,50000000,Germany,CTO,Specialist,Referral,46,28,89,1,0,0,0,1,12,1,8.33,3,3,1,1,0,Negotiation,0,10,0,1,2025-04-06,2025-07-27,0,0
+LEAD_00370,Company_370,Energy,Medium (251-1000),500,5000000,India,Marketing Director,Director,Cold Email,3,7,83,9,2,0,4,1,6,6,100.0,9,2,2,1,0,Initial Contact,1,5,0,0,2025-03-23,2025-04-13,0,0
+LEAD_00371,Company_371,Manufacturing,Enterprise (5000+),25,5000000,UK,Marketing Director,Manager,Inbound,6,11,40,8,1,0,0,0,11,1,9.09,6,3,1,0,1,Discovery,1,1,0,0,2025-11-12,2026-04-06,0,0
+LEAD_00372,Company_372,Telecommunications,Enterprise (5000+),25,2000000,Singapore,CEO,C-Level,Content,44,12,48,3,2,0,1,2,9,11,122.22,8,4,1,0,0,Initial Contact,1,6,0,0,2025-01-20,2025-06-15,0,0
+LEAD_00373,Company_373,Finance,Enterprise (5000+),500,10000000,UK,Operations Manager,Manager,Trade Show,34,10,90,2,2,0,3,1,11,5,45.45,7,0,1,2,0,Proposal,0,6,1,1,2024-12-14,2025-04-12,0,0
+LEAD_00374,Company_374,Telecommunications,Enterprise (5000+),3000,500000000,USA,CEO,C-Level,Trade Show,47,11,48,6,1,0,0,0,9,4,44.44,8,1,1,2,0,Proposal,1,4,0,1,2025-10-08,2026-03-22,0,0
+LEAD_00375,Company_375,Technology,Small (51-250),3000,100000000,Australia,CFO,Director,Content,8,0,75,7,0,0,4,3,14,3,21.43,7,2,1,2,0,Negotiation,1,7,0,0,2025-03-21,2025-05-20,0,0
+LEAD_00376,Company_376,Manufacturing,Small (51-250),500,5000000,Germany,CFO,Manager,Partner,7,16,70,1,2,0,1,4,8,6,75.0,1,4,3,0,0,Discovery,0,4,0,0,2025-05-23,2025-11-05,0,0
+LEAD_00377,Company_377,Manufacturing,Medium (251-1000),7500,50000000,India,VP Sales,Specialist,Content,44,15,2,6,2,0,1,0,3,7,233.33,6,2,0,2,0,Demo,0,0,0,0,2025-08-27,2026-01-14,1,283485
+LEAD_00378,Company_378,Technology,Startup (1-50),1500,2000000,UK,CFO,C-Level,Trade Show,16,10,9,4,0,1,4,4,3,3,100.0,1,3,4,1,0,Discovery,1,8,1,0,2025-06-18,2025-10-09,0,0
+LEAD_00379,Company_379,Finance,Enterprise (5000+),25,2000000,Germany,VP Sales,Manager,Referral,16,12,97,4,0,1,4,1,2,0,0.0,1,2,1,2,0,Initial Contact,1,3,0,0,2025-02-18,2025-06-27,0,0
+LEAD_00380,Company_380,Technology,Startup (1-50),7500,100000000,USA,CTO,Specialist,Google Ads,48,17,88,2,1,0,0,1,5,0,0.0,3,4,4,1,0,Not Started,0,1,1,1,2025-10-28,2025-12-25,0,0
+LEAD_00381,Company_381,Telecommunications,Startup (1-50),25,50000000,Australia,CEO,Manager,Google Ads,32,10,34,4,1,1,2,0,14,0,0.0,0,1,4,0,1,Proposal,0,3,0,0,2025-07-28,2025-07-31,0,0
+LEAD_00382,Company_382,Education,Medium (251-1000),1500,10000000,Canada,Procurement Manager,Manager,Inbound,31,27,79,1,1,0,1,4,12,10,83.33,4,1,3,1,1,Initial Contact,0,8,0,0,2025-01-18,2025-06-16,0,0
+LEAD_00383,Company_383,Manufacturing,Enterprise (5000+),3000,50000000,Singapore,CTO,Manager,Inbound,7,11,1,3,0,0,0,1,14,0,0.0,5,2,1,1,1,Negotiation,0,1,0,1,2025-01-25,2025-02-17,0,0
+LEAD_00384,Company_384,Retail,Enterprise (5000+),7500,10000000,Germany,CFO,C-Level,Content,18,5,23,5,2,0,4,3,4,4,100.0,8,0,4,1,1,Proposal,1,3,1,0,2025-08-13,2025-12-28,1,336052
+LEAD_00385,Company_385,Retail,Large (1000-5000),150,50000000,Germany,CTO,Specialist,LinkedIn,37,8,73,0,2,0,0,2,7,3,42.86,9,2,1,0,0,Demo,1,1,0,0,2025-08-08,2025-10-30,0,0
+LEAD_00386,Company_386,Telecommunications,Startup (1-50),150,50000000,Canada,CTO,Director,Content,2,15,37,9,1,0,4,2,4,12,300.0,7,3,2,0,0,Proposal,1,4,1,0,2025-09-30,2025-11-24,0,0
+LEAD_00387,Company_387,Healthcare,Startup (1-50),150,500000,Germany,CTO,C-Level,Partner,4,3,21,3,0,0,3,1,9,13,144.44,1,1,2,0,0,Not Started,0,2,0,1,2024-11-23,2025-03-13,0,0
+LEAD_00388,Company_388,Energy,Small (51-250),3000,2000000,USA,CFO,C-Level,Content,12,2,25,5,2,0,4,4,12,8,66.67,0,1,2,0,1,Discovery,1,9,0,1,2025-07-31,2025-11-24,0,0
+LEAD_00389,Company_389,Technology,Large (1000-5000),3000,50000000,USA,Procurement Manager,C-Level,Inbound,46,27,42,8,1,0,4,1,12,14,116.67,1,1,4,2,1,Not Started,0,1,1,0,2025-03-21,2025-08-15,1,166726
+LEAD_00390,Company_390,Technology,Small (51-250),1500,100000000,Canada,Operations Manager,Director,Google Ads,45,15,54,1,2,0,4,4,2,2,100.0,6,0,2,0,0,Not Started,0,8,1,1,2025-06-04,2025-08-05,0,0
+LEAD_00391,Company_391,Healthcare,Small (51-250),25,50000000,Singapore,CTO,Specialist,Trade Show,30,23,38,6,2,0,2,3,11,13,118.18,3,0,3,1,0,Discovery,0,4,0,0,2025-09-09,2025-12-05,1,464111
+LEAD_00392,Company_392,Healthcare,Small (51-250),1500,5000000,India,VP Sales,Specialist,Content,15,26,90,5,0,0,4,4,14,6,42.86,9,4,3,0,0,Proposal,0,9,0,1,2025-07-04,2025-12-18,0,0
+LEAD_00393,Company_393,Telecommunications,Medium (251-1000),1500,2000000,UK,CFO,Specialist,Trade Show,49,25,28,1,0,0,1,1,6,10,166.67,4,2,4,2,1,Negotiation,0,4,0,1,2024-12-19,2025-03-29,0,0
+LEAD_00394,Company_394,Telecommunications,Medium (251-1000),3000,5000000,India,CTO,Manager,Trade Show,31,29,110,7,2,0,1,3,7,7,100.0,6,2,1,2,0,Discovery,0,0,0,1,2025-04-03,2025-04-30,0,0
+LEAD_00395,Company_395,Healthcare,Small (51-250),150,2000000,Germany,Procurement Manager,Manager,LinkedIn,21,24,101,6,1,0,0,0,4,5,125.0,2,3,0,2,0,Discovery,0,5,1,0,2025-03-26,2025-09-16,0,0
+LEAD_00396,Company_396,Manufacturing,Large (1000-5000),75,5000000,UK,Operations Manager,Manager,Trade Show,28,11,19,4,0,1,2,2,13,11,84.62,9,1,1,1,0,Demo,0,6,0,1,2025-03-12,2025-04-15,0,0
+LEAD_00397,Company_397,Telecommunications,Startup (1-50),25,50000000,Canada,CFO,Director,Google Ads,21,10,90,4,2,0,0,1,6,12,200.0,1,0,1,0,0,Proposal,1,0,0,1,2025-10-02,2025-11-04,0,0
+LEAD_00398,Company_398,Education,Large (1000-5000),3000,50000000,Canada,Marketing Director,Manager,Referral,42,4,40,6,0,0,1,1,7,9,128.57,6,3,1,0,1,Discovery,0,8,1,1,2025-01-21,2025-04-23,0,0
+LEAD_00399,Company_399,Telecommunications,Enterprise (5000+),150,500000,Singapore,Operations Manager,Director,Referral,2,24,53,8,0,0,1,1,4,12,300.0,4,3,1,0,0,Negotiation,1,7,1,1,2025-09-09,2025-12-14,0,0
+LEAD_00400,Company_400,Technology,Medium (251-1000),7500,100000000,UK,VP Sales,Specialist,Cold Email,9,17,19,8,0,0,3,3,8,0,0.0,0,0,0,1,1,Initial Contact,0,11,0,0,2025-03-02,2025-08-27,0,0
+LEAD_00401,Company_401,Telecommunications,Startup (1-50),75,5000000,USA,CTO,Manager,Partner,41,18,107,8,2,0,4,0,9,7,77.78,0,2,2,1,0,Proposal,1,7,1,0,2025-01-02,2025-05-30,0,0
+LEAD_00402,Company_402,Manufacturing,Startup (1-50),75,10000000,UK,Procurement Manager,Manager,Content,20,22,18,5,1,0,1,4,1,14,1400.0,8,1,1,2,1,Demo,1,6,0,0,2025-04-12,2025-09-27,0,0
+LEAD_00403,Company_403,Healthcare,Enterprise (5000+),3000,500000,Germany,Marketing Director,C-Level,Partner,15,22,83,9,1,0,0,0,7,9,128.57,4,2,3,2,1,Not Started,1,4,0,0,2025-09-04,2025-12-08,0,0
+LEAD_00404,Company_404,Technology,Enterprise (5000+),500,5000000,USA,Procurement Manager,Director,Google Ads,11,5,98,5,1,0,0,3,9,2,22.22,0,3,4,0,0,Discovery,1,2,1,1,2025-09-19,2026-02-25,0,0
+LEAD_00405,Company_405,Telecommunications,Small (51-250),25,5000000,Australia,Marketing Director,Specialist,Trade Show,1,21,110,2,0,0,4,1,12,7,58.33,6,1,4,1,0,Negotiation,0,11,0,1,2025-06-16,2025-07-24,0,0
+LEAD_00406,Company_406,Manufacturing,Medium (251-1000),75,500000,Australia,CFO,C-Level,Referral,40,17,65,0,2,0,4,2,10,11,110.0,8,4,3,1,1,Proposal,0,8,0,1,2025-01-30,2025-07-22,0,0
+LEAD_00407,Company_407,Education,Medium (251-1000),3000,50000000,Australia,Marketing Director,C-Level,Partner,23,25,29,6,0,0,3,1,5,3,60.0,0,3,1,0,0,Negotiation,0,6,0,0,2025-07-18,2025-08-28,0,0
+LEAD_00408,Company_408,Telecommunications,Large (1000-5000),3000,5000000,Canada,VP Sales,Specialist,Google Ads,34,5,52,3,1,0,2,4,12,7,58.33,9,2,0,0,1,Negotiation,0,10,1,0,2025-04-05,2025-08-20,0,0
+LEAD_00409,Company_409,Manufacturing,Small (51-250),150,50000000,UK,VP Sales,C-Level,Referral,29,3,33,0,1,0,0,2,2,10,500.0,3,2,2,2,1,Not Started,0,9,0,1,2024-12-15,2025-05-01,0,0
+LEAD_00410,Company_410,Education,Small (51-250),7500,500000,Australia,CEO,Director,Trade Show,29,11,21,7,2,0,4,1,10,0,0.0,2,2,4,2,1,Demo,1,9,0,0,2025-06-12,2025-08-30,1,69696
+LEAD_00411,Company_411,Healthcare,Small (51-250),500,50000000,India,VP Sales,Director,Partner,46,18,66,5,0,0,0,2,6,2,33.33,4,0,2,2,0,Proposal,0,7,0,0,2025-10-22,2026-02-27,0,0
+LEAD_00412,Company_412,Telecommunications,Small (51-250),25,2000000,Singapore,Operations Manager,Manager,Referral,34,28,5,5,1,0,4,0,12,5,41.67,6,3,0,0,0,Discovery,1,5,0,1,2025-07-29,2025-08-20,0,0
+LEAD_00413,Company_413,Education,Medium (251-1000),1500,10000000,India,Marketing Director,C-Level,Content,18,26,78,1,2,0,1,3,12,14,116.67,7,1,4,0,0,Demo,1,11,0,1,2025-09-02,2025-09-18,0,0
+LEAD_00414,Company_414,Technology,Medium (251-1000),7500,500000000,Australia,VP Sales,Manager,Inbound,49,28,26,0,0,0,0,1,7,14,200.0,1,2,2,2,0,Discovery,1,10,1,0,2025-10-28,2025-11-29,1,198961
+LEAD_00415,Company_415,Healthcare,Small (51-250),7500,5000000,Singapore,CFO,C-Level,Content,7,1,9,1,0,1,1,4,2,8,400.0,6,2,0,2,1,Initial Contact,1,4,0,1,2025-08-06,2025-12-26,0,0
+LEAD_00416,Company_416,Technology,Large (1000-5000),150,100000000,Germany,Procurement Manager,Director,Cold Email,25,16,72,3,1,0,0,0,2,1,50.0,0,0,2,1,1,Negotiation,1,7,0,1,2025-07-12,2025-08-19,0,0
+LEAD_00417,Company_417,Retail,Startup (1-50),75,10000000,India,Procurement Manager,Director,Cold Email,48,10,96,1,1,1,2,1,10,10,100.0,6,1,1,1,0,Initial Contact,0,2,0,1,2024-11-28,2025-03-06,0,0
+LEAD_00418,Company_418,Finance,Startup (1-50),75,500000000,UK,CEO,Director,Referral,39,10,95,0,0,0,3,0,14,0,0.0,7,3,0,2,1,Negotiation,0,11,0,1,2025-05-31,2025-10-14,0,0
+LEAD_00419,Company_419,Telecommunications,Large (1000-5000),150,50000000,UK,Procurement Manager,C-Level,Inbound,6,20,47,6,0,0,1,4,12,14,116.67,1,4,2,2,0,Not Started,1,6,1,0,2025-03-01,2025-03-22,0,0
+LEAD_00420,Company_420,Education,Small (51-250),3000,5000000,India,Marketing Director,Director,Google Ads,29,15,69,7,1,0,4,1,10,9,90.0,8,0,1,1,0,Demo,1,1,0,1,2024-12-13,2025-02-07,0,0
+LEAD_00421,Company_421,Finance,Medium (251-1000),75,50000000,Australia,CEO,C-Level,Content,6,1,104,5,0,0,2,4,1,2,200.0,0,3,1,2,1,Discovery,1,2,0,0,2025-02-08,2025-03-26,0,0
+LEAD_00422,Company_422,Finance,Startup (1-50),500,2000000,UK,Marketing Director,Manager,Google Ads,2,1,58,3,1,0,0,2,4,3,75.0,5,4,0,1,1,Not Started,0,11,0,0,2025-11-18,2025-12-31,0,0
+LEAD_00423,Company_423,Education,Enterprise (5000+),25,500000,Germany,CFO,C-Level,Inbound,0,22,99,5,0,0,1,4,7,10,142.86,0,2,3,1,0,Discovery,1,1,0,1,2025-04-01,2025-07-30,0,0
+LEAD_00424,Company_424,Healthcare,Enterprise (5000+),7500,5000000,USA,CEO,Manager,Google Ads,35,7,58,2,1,0,0,2,14,4,28.57,2,2,4,1,1,Demo,0,4,0,1,2025-03-14,2025-04-29,0,0
+LEAD_00425,Company_425,Telecommunications,Large (1000-5000),7500,500000000,Australia,CTO,C-Level,Inbound,24,12,1,7,2,0,0,1,9,2,22.22,5,1,0,0,0,Proposal,0,6,1,1,2025-01-03,2025-02-20,0,0
+LEAD_00426,Company_426,Retail,Small (51-250),500,500000000,Germany,Operations Manager,Manager,Referral,36,9,28,9,1,0,0,2,3,12,400.0,2,4,1,0,0,Initial Contact,0,10,0,1,2025-08-04,2025-10-27,1,228216
+LEAD_00427,Company_427,Technology,Startup (1-50),75,2000000,Singapore,Operations Manager,Director,Google Ads,0,7,67,1,1,1,3,1,12,9,75.0,7,2,1,2,0,Initial Contact,0,9,1,1,2025-02-17,2025-03-20,0,0
+LEAD_00428,Company_428,Manufacturing,Small (51-250),7500,2000000,Germany,Marketing Director,Manager,Content,14,29,64,4,2,0,3,1,11,10,90.91,4,2,0,1,1,Discovery,0,10,0,1,2025-05-24,2025-11-01,0,0
+LEAD_00429,Company_429,Technology,Startup (1-50),1500,5000000,Australia,Procurement Manager,Director,Trade Show,36,3,82,0,0,0,4,3,7,1,14.29,1,1,3,0,0,Discovery,0,10,0,0,2025-04-21,2025-10-10,0,0
+LEAD_00430,Company_430,Manufacturing,Large (1000-5000),25,50000000,Singapore,CTO,Director,Cold Email,12,14,25,5,2,0,1,1,7,1,14.29,3,3,4,2,0,Discovery,0,10,0,0,2025-01-31,2025-04-12,0,0
+LEAD_00431,Company_431,Technology,Large (1000-5000),25,100000000,Australia,CEO,Manager,Trade Show,39,29,88,1,1,0,2,2,7,6,85.71,8,2,2,2,0,Demo,0,9,1,0,2025-09-09,2025-09-17,0,0
+LEAD_00432,Company_432,Education,Enterprise (5000+),7500,500000000,UK,CTO,C-Level,Google Ads,7,0,9,3,0,0,2,3,2,8,400.0,3,0,0,2,1,Proposal,1,0,0,0,2025-02-10,2025-06-20,0,0
+LEAD_00433,Company_433,Retail,Small (51-250),150,500000000,USA,CTO,C-Level,Trade Show,4,10,52,5,2,1,2,3,6,9,150.0,9,0,4,2,0,Initial Contact,1,9,0,0,2025-05-29,2025-10-21,0,0
+LEAD_00434,Company_434,Telecommunications,Enterprise (5000+),7500,2000000,Australia,Procurement Manager,Specialist,Content,8,6,78,9,0,0,0,1,2,1,50.0,9,3,4,2,0,Not Started,0,8,0,1,2025-07-20,2025-09-10,0,0
+LEAD_00435,Company_435,Manufacturing,Small (51-250),150,10000000,Australia,CEO,C-Level,Content,0,16,58,7,0,0,3,4,6,6,100.0,7,4,1,1,0,Negotiation,0,0,1,1,2025-04-07,2025-05-22,0,0
+LEAD_00436,Company_436,Telecommunications,Enterprise (5000+),7500,2000000,UK,CFO,Specialist,Google Ads,35,26,21,7,2,0,1,4,13,6,46.15,4,1,2,2,0,Demo,1,0,0,1,2025-01-23,2025-03-01,0,0
+LEAD_00437,Company_437,Telecommunications,Medium (251-1000),1500,100000000,Canada,Procurement Manager,C-Level,Referral,34,19,50,5,0,0,0,3,10,10,100.0,9,0,0,1,1,Initial Contact,0,11,0,1,2025-08-29,2026-02-15,0,0
+LEAD_00438,Company_438,Telecommunications,Medium (251-1000),3000,50000000,UK,CTO,C-Level,Trade Show,1,23,47,3,2,0,3,1,3,6,200.0,0,0,1,0,0,Proposal,0,9,1,1,2025-03-12,2025-04-25,0,0
+LEAD_00439,Company_439,Energy,Medium (251-1000),25,50000000,Singapore,CTO,Director,Referral,39,17,20,7,1,0,3,4,14,2,14.29,6,3,1,2,1,Demo,1,7,1,0,2025-06-27,2025-10-22,0,0
+LEAD_00440,Company_440,Healthcare,Medium (251-1000),7500,10000000,UK,CFO,Specialist,Referral,22,21,119,7,0,1,1,1,2,11,550.0,2,4,3,0,0,Not Started,1,5,0,0,2025-07-23,2025-08-30,0,0
+LEAD_00441,Company_441,Technology,Startup (1-50),1500,500000000,UK,CTO,C-Level,Inbound,8,28,21,9,1,0,1,1,12,6,50.0,9,4,4,1,1,Initial Contact,0,5,0,0,2025-09-16,2025-12-24,0,0
+LEAD_00442,Company_442,Telecommunications,Medium (251-1000),150,2000000,USA,CTO,Specialist,LinkedIn,33,21,99,0,1,1,1,3,14,0,0.0,7,3,0,1,0,Demo,0,11,0,1,2025-02-12,2025-06-16,0,0
+LEAD_00443,Company_443,Technology,Large (1000-5000),150,50000000,UK,CTO,Director,Google Ads,45,11,97,3,0,0,0,3,6,9,150.0,2,0,0,0,0,Initial Contact,0,8,0,0,2025-02-10,2025-02-16,0,0
+LEAD_00444,Company_444,Telecommunications,Large (1000-5000),25,100000000,Australia,Operations Manager,Director,Cold Email,13,8,29,3,2,0,4,0,2,0,0.0,0,1,0,2,0,Initial Contact,0,3,1,1,2025-08-06,2025-10-13,0,0
+LEAD_00445,Company_445,Manufacturing,Startup (1-50),500,5000000,USA,Procurement Manager,Specialist,Content,3,4,24,6,0,0,1,4,5,4,80.0,4,0,1,2,1,Proposal,0,7,0,1,2025-01-24,2025-07-22,0,0
+LEAD_00446,Company_446,Healthcare,Medium (251-1000),7500,500000,India,VP Sales,Director,Content,29,9,108,6,1,0,4,4,2,14,700.0,1,4,3,0,1,Negotiation,0,3,1,0,2025-08-05,2025-11-14,0,0
+LEAD_00447,Company_447,Healthcare,Medium (251-1000),75,500000,Canada,Procurement Manager,Manager,Google Ads,30,3,27,7,1,1,0,4,3,1,33.33,3,0,2,0,0,Proposal,0,1,0,0,2025-10-15,2026-03-27,0,0
+LEAD_00448,Company_448,Education,Medium (251-1000),150,500000,USA,CFO,Manager,Inbound,37,4,64,4,2,0,4,2,3,8,266.67,0,1,1,0,1,Initial Contact,1,10,0,0,2025-06-26,2025-11-07,0,0
+LEAD_00449,Company_449,Energy,Enterprise (5000+),3000,500000000,Singapore,CTO,Director,Partner,10,27,112,6,0,0,2,1,6,14,233.33,8,2,2,2,0,Demo,1,7,0,0,2025-03-03,2025-03-16,0,0
+LEAD_00450,Company_450,Education,Small (51-250),3000,2000000,India,Procurement Manager,Manager,Partner,34,27,44,7,1,0,4,3,6,6,100.0,5,0,3,2,0,Not Started,1,11,1,1,2025-06-14,2025-07-14,0,0
+LEAD_00451,Company_451,Education,Enterprise (5000+),150,10000000,USA,Operations Manager,C-Level,Partner,7,9,67,8,1,0,1,4,10,3,30.0,7,3,4,2,0,Proposal,1,6,0,1,2025-02-28,2025-06-08,0,0
+LEAD_00452,Company_452,Education,Small (51-250),500,50000000,USA,CFO,Specialist,Inbound,2,10,6,2,1,0,0,0,3,3,100.0,3,2,0,0,0,Negotiation,0,3,0,1,2025-05-02,2025-05-04,1,355259
+LEAD_00453,Company_453,Education,Medium (251-1000),500,5000000,Canada,Marketing Director,C-Level,Cold Email,13,20,48,2,2,0,1,4,3,1,33.33,8,3,2,2,1,Initial Contact,1,8,0,1,2025-06-18,2025-08-15,0,0
+LEAD_00454,Company_454,Education,Medium (251-1000),1500,100000000,Australia,Procurement Manager,Specialist,Content,12,23,8,3,1,0,2,1,13,4,30.77,1,3,1,1,0,Not Started,0,8,1,1,2025-11-07,2025-12-13,0,0
+LEAD_00455,Company_455,Retail,Enterprise (5000+),3000,5000000,Singapore,Marketing Director,Director,Google Ads,44,9,35,4,1,0,1,1,12,3,25.0,8,3,2,0,0,Proposal,0,7,1,1,2025-01-27,2025-04-09,0,0
+LEAD_00456,Company_456,Healthcare,Enterprise (5000+),1500,100000000,Germany,CTO,C-Level,Inbound,31,27,82,9,0,0,1,3,13,11,84.62,4,0,4,2,0,Proposal,1,0,0,0,2025-01-02,2025-06-24,0,0
+LEAD_00457,Company_457,Education,Small (51-250),3000,500000000,Germany,Operations Manager,Director,Content,33,7,0,0,0,0,1,2,1,12,1200.0,5,4,0,0,0,Proposal,1,6,0,1,2025-08-27,2026-01-11,0,0
+LEAD_00458,Company_458,Telecommunications,Large (1000-5000),7500,2000000,USA,Operations Manager,Director,Referral,44,1,9,6,1,0,3,3,7,0,0.0,2,2,2,1,0,Proposal,1,4,1,0,2025-02-13,2025-06-19,0,0
+LEAD_00459,Company_459,Healthcare,Small (51-250),7500,500000,UK,Procurement Manager,Specialist,Trade Show,18,22,35,8,1,1,2,4,13,11,84.62,3,1,4,1,0,Not Started,0,6,1,0,2025-03-20,2025-06-05,0,0
+LEAD_00460,Company_460,Healthcare,Enterprise (5000+),75,2000000,Singapore,CFO,Specialist,Trade Show,37,7,72,7,0,0,1,0,8,7,87.5,5,4,1,0,0,Demo,1,11,0,0,2025-01-24,2025-03-15,0,0
+LEAD_00461,Company_461,Finance,Enterprise (5000+),7500,500000000,India,CFO,Specialist,Inbound,15,15,108,4,2,0,1,3,2,2,100.0,6,0,3,0,0,Negotiation,1,8,0,1,2024-11-23,2024-12-25,0,0
+LEAD_00462,Company_462,Retail,Startup (1-50),75,10000000,UK,Operations Manager,C-Level,Content,1,26,45,3,2,0,1,2,4,13,325.0,0,3,1,1,0,Negotiation,0,1,0,0,2024-12-01,2025-03-09,0,0
+LEAD_00463,Company_463,Education,Enterprise (5000+),7500,10000000,UK,CFO,Manager,LinkedIn,39,21,105,6,2,0,0,3,10,5,50.0,6,1,0,0,0,Initial Contact,0,10,0,0,2025-01-08,2025-02-20,0,0
+LEAD_00464,Company_464,Technology,Startup (1-50),25,500000000,Singapore,Operations Manager,Specialist,Cold Email,16,4,31,4,2,0,3,1,7,3,42.86,0,2,1,1,0,Discovery,0,3,1,1,2025-11-11,2026-03-16,0,0
+LEAD_00465,Company_465,Manufacturing,Large (1000-5000),7500,100000000,Australia,Procurement Manager,Specialist,Partner,33,26,31,6,2,0,0,4,8,8,100.0,4,4,1,1,0,Demo,1,3,0,1,2025-03-18,2025-06-21,0,0
+LEAD_00466,Company_466,Energy,Small (51-250),1500,50000000,USA,VP Sales,C-Level,Cold Email,41,24,5,0,2,0,3,4,1,6,600.0,5,4,1,2,0,Initial Contact,0,1,0,1,2025-01-12,2025-03-31,0,0
+LEAD_00467,Company_467,Telecommunications,Small (51-250),150,50000000,USA,Operations Manager,Specialist,Cold Email,15,28,47,0,2,0,1,4,4,8,200.0,1,1,1,0,0,Initial Contact,0,2,0,1,2025-02-15,2025-04-10,0,0
+LEAD_00468,Company_468,Technology,Startup (1-50),1500,100000000,USA,Marketing Director,C-Level,Inbound,37,2,37,9,2,1,2,4,6,9,150.0,9,0,0,0,0,Proposal,0,10,1,1,2025-03-27,2025-05-13,0,0
+LEAD_00469,Company_469,Retail,Small (51-250),150,10000000,USA,CFO,Director,Referral,1,11,16,2,0,0,4,4,3,2,66.67,8,2,4,2,0,Discovery,0,7,0,1,2025-05-01,2025-05-15,0,0
+LEAD_00470,Company_470,Manufacturing,Enterprise (5000+),500,10000000,Germany,Operations Manager,Specialist,Cold Email,1,12,73,1,2,0,4,4,5,0,0.0,9,1,2,1,0,Discovery,1,11,0,0,2025-03-18,2025-09-10,0,0
+LEAD_00471,Company_471,Retail,Medium (251-1000),1500,10000000,USA,Operations Manager,Specialist,Trade Show,25,12,113,1,2,0,1,0,10,4,40.0,5,3,3,0,0,Demo,0,8,0,1,2025-03-30,2025-05-24,1,302338
+LEAD_00472,Company_472,Telecommunications,Startup (1-50),500,2000000,Germany,Procurement Manager,Director,Referral,12,9,26,6,2,0,0,2,9,2,22.22,6,2,2,2,0,Discovery,1,5,0,1,2025-08-31,2026-02-04,0,0
+LEAD_00473,Company_473,Healthcare,Small (51-250),75,10000000,Germany,CFO,Director,Google Ads,46,3,53,9,1,1,2,4,11,5,45.45,9,4,2,2,1,Initial Contact,1,9,0,0,2024-11-29,2025-05-23,0,0
+LEAD_00474,Company_474,Manufacturing,Startup (1-50),75,5000000,Australia,VP Sales,Director,Cold Email,30,8,49,1,0,0,3,2,13,7,53.85,7,1,3,0,0,Discovery,1,1,1,0,2025-11-07,2026-01-09,0,0
+LEAD_00475,Company_475,Healthcare,Startup (1-50),25,500000,USA,Procurement Manager,Specialist,Cold Email,33,21,34,3,0,0,1,4,3,10,333.33,9,4,0,2,0,Discovery,0,1,0,0,2024-12-28,2025-01-16,0,0
+LEAD_00476,Company_476,Telecommunications,Medium (251-1000),7500,10000000,Canada,VP Sales,Manager,Google Ads,38,23,115,1,0,0,2,3,5,12,240.0,0,4,3,1,1,Negotiation,0,6,0,1,2025-11-04,2026-02-03,0,0
+LEAD_00477,Company_477,Technology,Enterprise (5000+),1500,100000000,India,Procurement Manager,Manager,Cold Email,2,22,84,5,2,0,2,4,8,3,37.5,7,4,0,2,0,Initial Contact,0,7,0,0,2025-10-06,2026-02-20,0,0
+LEAD_00478,Company_478,Telecommunications,Startup (1-50),500,500000,UK,CFO,Manager,Google Ads,7,26,24,7,2,0,3,1,6,4,66.67,3,0,2,1,1,Not Started,0,7,0,1,2025-01-03,2025-04-14,0,0
+LEAD_00479,Company_479,Technology,Small (51-250),150,2000000,Germany,CEO,Specialist,Referral,22,1,27,9,1,0,2,0,4,4,100.0,9,4,0,1,0,Discovery,0,5,0,1,2025-07-04,2025-08-10,0,0
+LEAD_00480,Company_480,Manufacturing,Large (1000-5000),75,100000000,Singapore,CFO,Director,Trade Show,13,18,110,3,0,0,0,3,8,3,37.5,7,3,4,0,1,Discovery,1,9,0,1,2024-12-29,2025-04-15,0,0
+LEAD_00481,Company_481,Manufacturing,Startup (1-50),7500,500000,Singapore,CFO,Specialist,Google Ads,26,0,14,4,2,0,0,3,11,3,27.27,5,3,3,2,0,Proposal,0,7,0,1,2025-06-25,2025-09-25,0,0
+LEAD_00482,Company_482,Education,Startup (1-50),75,100000000,India,VP Sales,Director,LinkedIn,28,24,3,3,0,0,0,1,3,3,100.0,8,2,4,1,0,Discovery,0,0,0,0,2024-11-30,2025-01-21,0,0
+LEAD_00483,Company_483,Retail,Medium (251-1000),150,2000000,Singapore,VP Sales,Specialist,Inbound,38,28,92,2,1,0,2,4,3,3,100.0,3,4,2,1,1,Discovery,0,8,1,0,2025-03-29,2025-04-26,0,0
+LEAD_00484,Company_484,Education,Enterprise (5000+),7500,5000000,Canada,CFO,Specialist,Inbound,38,6,72,4,1,0,0,0,4,3,75.0,1,4,3,2,0,Negotiation,0,11,0,0,2025-05-13,2025-06-18,0,0
+LEAD_00485,Company_485,Retail,Large (1000-5000),7500,2000000,Singapore,CFO,Director,Google Ads,0,16,26,8,1,0,3,3,9,4,44.44,1,1,2,1,0,Initial Contact,1,0,0,1,2025-08-11,2025-12-05,0,0
+LEAD_00486,Company_486,Education,Small (51-250),500,2000000,UK,CFO,Manager,Inbound,16,2,25,7,0,0,2,0,5,1,20.0,4,0,4,2,1,Demo,0,2,0,0,2025-08-07,2025-10-10,0,0
+LEAD_00487,Company_487,Healthcare,Large (1000-5000),500,100000000,UK,VP Sales,Director,Cold Email,40,19,18,7,2,0,4,3,8,1,12.5,9,2,2,0,0,Initial Contact,0,11,1,0,2025-03-15,2025-04-02,0,0
+LEAD_00488,Company_488,Manufacturing,Small (51-250),1500,500000000,Germany,CFO,C-Level,Partner,29,19,119,7,2,0,2,4,6,8,133.33,8,4,3,1,0,Proposal,1,8,0,0,2025-08-18,2025-11-15,1,438053
+LEAD_00489,Company_489,Technology,Enterprise (5000+),1500,50000000,USA,CFO,C-Level,Partner,12,20,91,7,1,0,3,3,3,1,33.33,2,1,3,1,0,Initial Contact,0,10,1,1,2025-04-14,2025-09-24,0,0
+LEAD_00490,Company_490,Retail,Small (51-250),3000,10000000,Australia,CTO,Director,Inbound,20,29,16,6,2,0,4,3,8,5,62.5,7,0,2,2,0,Discovery,0,4,0,0,2025-01-26,2025-04-14,0,0
+LEAD_00491,Company_491,Telecommunications,Medium (251-1000),3000,10000000,Canada,CEO,Specialist,Referral,18,2,42,7,1,0,2,2,12,1,8.33,3,2,3,2,1,Proposal,0,8,1,1,2024-12-16,2025-06-01,0,0
+LEAD_00492,Company_492,Retail,Medium (251-1000),25,5000000,Germany,Marketing Director,C-Level,Content,18,2,40,7,0,0,0,4,9,4,44.44,5,2,3,2,1,Initial Contact,0,8,0,0,2025-07-10,2025-10-08,0,0
+LEAD_00493,Company_493,Technology,Medium (251-1000),75,5000000,Canada,CEO,C-Level,Referral,24,16,41,7,1,1,1,1,8,3,37.5,9,4,2,2,0,Proposal,0,5,0,1,2024-11-24,2024-12-02,0,0
+LEAD_00494,Company_494,Education,Medium (251-1000),1500,10000000,USA,CTO,Specialist,Content,21,6,49,9,0,1,1,1,13,11,84.62,5,2,4,1,0,Demo,0,10,0,0,2025-06-18,2025-07-03,0,0
+LEAD_00495,Company_495,Retail,Large (1000-5000),500,50000000,Singapore,Marketing Director,Specialist,Partner,30,26,83,6,1,1,0,4,4,6,150.0,2,1,3,0,0,Initial Contact,1,0,0,1,2025-10-23,2025-10-30,0,0
+LEAD_00496,Company_496,Energy,Enterprise (5000+),150,10000000,Singapore,Procurement Manager,Manager,Partner,16,25,108,0,2,0,1,1,14,14,100.0,4,2,3,0,0,Not Started,0,9,1,1,2025-02-11,2025-02-28,0,0
+LEAD_00497,Company_497,Healthcare,Small (51-250),500,500000000,Australia,CFO,Specialist,Google Ads,22,13,39,3,2,0,1,4,14,6,42.86,2,3,3,0,1,Discovery,1,6,0,0,2025-07-27,2025-10-21,0,0
+LEAD_00498,Company_498,Manufacturing,Small (51-250),75,50000000,USA,CTO,Director,Trade Show,31,16,38,3,1,0,0,1,13,12,92.31,0,1,3,0,0,Proposal,1,5,1,1,2025-01-19,2025-05-17,0,0
+LEAD_00499,Company_499,Technology,Medium (251-1000),3000,5000000,Germany,Procurement Manager,Director,LinkedIn,9,17,112,4,2,0,0,2,11,5,45.45,6,0,2,2,0,Not Started,0,8,0,1,2025-03-31,2025-06-03,0,0
+LEAD_00500,Company_500,Manufacturing,Medium (251-1000),500,500000,Australia,CFO,Manager,Referral,9,12,116,9,2,0,2,1,6,9,150.0,3,0,4,1,1,Not Started,0,6,0,1,2025-11-19,2025-12-01,0,0
